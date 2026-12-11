@@ -1,8 +1,11 @@
 import io
+from pathlib import Path
+import sys
 import unittest
 import zipfile
 import numpy as np
 import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from compphish_external import identity_audit,metrics,decode_html,html_index,IDENTITIES
 
 

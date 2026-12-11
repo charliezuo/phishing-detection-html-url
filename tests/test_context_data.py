@@ -3,12 +3,14 @@ from copy import deepcopy
 from contextlib import ExitStack,redirect_stdout
 import io
 from pathlib import Path
+import sys
 import unittest
 from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 import context_data
 from dataio import DATASET,REVISION
 
