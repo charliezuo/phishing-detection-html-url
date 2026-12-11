@@ -1,0 +1,7 @@
+population,kind,rows,missing,truncated,parse_failed,body_seen
+new_train,platform_curated_hosted_demo,55,0,4,0,55
+new_train,sso_provider_html,266,0,96,0,170
+validation,platform_curated_hosted_demo,18,0,0,0,18
+validation,sso_provider_html,7,0,0,0,7
+test,platform_curated_hosted_demo,18,0,0,0,18
+test,sso_provider_html,23,0,0,0,23

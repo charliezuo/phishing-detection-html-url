@@ -1,0 +1,6 @@
+diagnostic,benign,phish
+html_missing,0.0,0.0
+html_truncated,0.4871244635193133,0.10390199637023594
+html_parse_failed,0.0,0.0
+url_invalid,0.0,0.0
+target_available,0.001072961373390558,1.0

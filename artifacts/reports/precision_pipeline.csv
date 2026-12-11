@@ -1,0 +1,5 @@
+model,pages,passes,calls,offline_pipeline_ms_p50,offline_pipeline_ms_p95,extraction_ms_p50,classifier_ms_p50,source_html_bytes_p50,source_html_bytes_max,cached_feature_values_reproduced,includes_static_extraction,excludes_network_queue_http_and_cold_start
+Random forest,32,2,64,60.55685,155.95485999999997,6.7214,50.34725,38375.5,1792607,True,True,True
+XGBoost,32,2,64,10.725349999999999,111.31964999999991,8.52005,1.72385,38375.5,1792607,True,True,True
+LightGBM,32,2,64,7.4893,89.37120499999993,6.2323,0.93995,38375.5,1792607,True,True,True
+CatBoost,32,2,64,8.215150000000001,79.53116999999997,6.3979,1.5963,38375.5,1792607,True,True,True

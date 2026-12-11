@@ -1,0 +1,16 @@
+{
+  "tests_passed": 99,
+  "all_tests_passed": true,
+  "plan_sha256": "efd4a3402573e28625dde6d2bb261dfe1d40d4290b326dd6a75d0da61a051d43",
+  "model_manifest_sha256": "93696e3686f6a8288970f5d168e62b5d9ad5ccd823ab0d62bbf247c1e0af9930",
+  "model_payload_verified": true,
+  "numerical_replay_max_abs_difference": 0.0,
+  "threshold_decisions_replayed": true,
+  "no_refitting": true,
+  "no_threshold_tuning": true,
+  "no_live_targets_visited": true,
+  "dataset_source_hashes_verified": true,
+  "mapped_rows": 15358,
+  "conflicting_URL_HTML_label_groups": 0,
+  "worker_source_sha256": "5022f5d67b4875f52cce13ff5063fbeb504507e26ba77926502df98a9a9afeed"
+}

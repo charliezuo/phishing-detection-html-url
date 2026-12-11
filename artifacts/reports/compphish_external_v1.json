@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "dataset": "CompPhish v4",
+  "source": "https://data.mendeley.com/datasets/fmbs4kp9wz/4",
+  "doi": "10.17632/fmbs4kp9wz.4",
+  "threshold": 0.5,
+  "plan_sha256": "efd4a3402573e28625dde6d2bb261dfe1d40d4290b326dd6a75d0da61a051d43",
+  "frozen_model_manifest_sha256": "93696e3686f6a8288970f5d168e62b5d9ad5ccd823ab0d62bbf247c1e0af9930",
+  "plan": {
+    "schema_version": 1,
+    "dataset": "CompPhish",
+    "version": 4,
+    "doi": "10.17632/fmbs4kp9wz.4",
+    "source": "https://data.mendeley.com/datasets/fmbs4kp9wz/4",
+    "collection_period": "September2024\u2013August2025; no temporal-freshness claim relative to PhreshPhish",
+    "files": [
+      {
+        "name": "All_HTML.zip",
+        "url": "https://data.mendeley.com/public-files/datasets/fmbs4kp9wz/files/b0366589-b008-47f0-882f-518ee6213cde/file_downloaded",
+        "bytes": 725995327,
+        "sha256": "12440e4f911fabf4ec2c712ae014cb43e638e9a6adc6c7c6a506a8a7df24fcf7"
+      },
+      {
+        "name": "Mapping_File.xlsx",
+        "url": "https://data.mendeley.com/public-files/datasets/fmbs4kp9wz/files/867c433a-8cf3-459e-bb07-54f0f83fea60/file_downloaded",
+        "bytes": 635936,
+        "sha256": "e6dda6a21d925f8aba36090f295b08e9808a5dfe8dd3276bf8cd82022855f14a"
+      }
+    ],
+    "expected_rows": 15358,
+    "expected_benign": 8154,
+    "expected_phishing": 7204,
+    "label_mapping": {
+      "0": "benign",
+      "1": "phishing"
+    },
+    "bundle": "artifacts\\models\\normalized_context_v2\\context_expanded\\lightgbm\\bundle",
+    "bundle_manifest_sha256": "93696e3686f6a8288970f5d168e62b5d9ad5ccd823ab0d62bbf247c1e0af9930",
+    "threshold": 0.5,
+    "threshold_overrides_bundle_default": true,
+    "predictor_count": 59,
+    "model_or_policy_retuning": false,
+    "primary": "All mapped/scorable observations; no outcome-driven exclusions",
+    "secondary": "Novel connected components relative to all prior TRAIN/development candidates and inspected official-test identities",
+    "overlap_ids": [
+      "domain_group",
+      "url_group",
+      "html_group",
+      "html_prefix_group",
+      "ctx_site_group",
+      "ctx_normalized_text_group"
+    ],
+    "overlap_caveat": "Prior official-test cache contains original four identities but not canonical-site/normalized-text hashes; approximate kit overlap not ruled out.",
+    "decode_policy": "UTF8-sig strict; fallback Windows1252 with replacement and explicit flags",
+    "archive_max_uncompressed_bytes": 17179869184,
+    "html_file_max_bytes": 134217728,
+    "statistical_policy": "Primary P/R/F1/FPR plus AP; connected-group bootstrap95% intervals; report captured-HTML coverage and heuristic login/query/private-host slices. No feature or threshold selection on this dataset.",
+    "outputs": "Aggregate reports/notebook/figures public; raw data and row scores private"
+  },
+  "mapped_rows": 15358,
+  "scorable_rows": 15358,
+  "unscorable_rows": 0,
+  "unscorable_reasons": {},
+  "primary": {
+    "rows": 15358,
+    "phishing_rows": 7204,
+    "benign_rows": 8154,
+    "tp": 6497,
+    "fp": 2548,
+    "fn": 707,
+    "tn": 5606,
+    "precision": 0.7182974018794914,
+    "recall": 0.9018600777345919,
+    "f1": 0.7996799803064804,
+    "false_positive_rate": 0.31248467010056413,
+    "accuracy": 0.7880583409298085,
+    "average_precision": 0.8734935194603262,
+    "roc_auc": 0.8827992587036038
+  },
+  "novel_connected": {
+    "rows": 9735,
+    "phishing_rows": 4146,
+    "benign_rows": 5589,
+    "tp": 3736,
+    "fp": 2017,
+    "fn": 410,
+    "tn": 3572,
+    "precision": 0.6494003128802364,
+    "recall": 0.9011095031355524,
+    "f1": 0.7548237195676331,
+    "false_positive_rate": 0.36088745750581497,
+    "accuracy": 0.750693374422188,
+    "average_precision": 0.8489272782118343,
+    "roc_auc": 0.8701987191952494
+  },
+  "group_bootstrap95": {
+    "primary": {
+      "repeats": 1000,
+      "groups": 10317,
+      "largest_external_group": 627,
+      "intervals": {
+        "precision": {
+          "lower": 0.6702777472206999,
+          "upper": 0.7600286746935615,
+          "valid_repeats": 1000
+        },
+        "recall": {
+          "lower": 0.8424678277702324,
+          "upper": 0.9460879247231575,
+          "valid_repeats": 1000
+        },
+        "false_positive_rate": {
+          "lower": 0.2985686414553625,
+          "upper": 0.32633801952819014,
+          "valid_repeats": 1000
+        }
+      }
+    },
+    "novel_connected": {
+      "repeats": 1000,
+      "groups": 7948,
+      "largest_external_group": 187,
+      "intervals": {
+        "precision": {
+          "lower": 0.6186095900566002,
+          "upper": 0.6838593437897914,
+          "valid_repeats": 1000
+        },
+        "recall": {
+          "lower": 0.8176525459109552,
+          "upper": 0.9545336015949816,
+          "valid_repeats": 1000
+        },
+        "false_positive_rate": {
+          "lower": 0.34568093707029046,
+          "upper": 0.3779270346634406,
+          "valid_repeats": 1000
+        }
+      }
+    }
+  },
+  "overlap": {
+    "reference_rows": 199201,
+    "external_rows_connected_to_prior": 5623,
+    "novel_rows": 9735,
+    "per_reference_source": {
+      "previously_inspected_test": 4644,
+      "prior_train_dev": 4386
+    },
+    "direct_identity_matches": {
+      "domain_group": 4293,
+      "url_group": 144,
+      "html_group": 177,
+      "html_prefix_group": 177,
+      "ctx_site_group": 3005,
+      "ctx_normalized_text_group": 554
+    },
+    "prior_identity_cache_sha256": {
+      "data\\derived\\context_v2\\extracted\\train-000.parquet": "9cdbbd9d933453d3e5c04a91c6835dcacfc90ab26d0612511e35fd74baea411c",
+      "data\\derived\\context_v2\\extracted\\train-001.parquet": "453ec6268d36125735bf21ba2c1a5de8cfa64a75c409e966b644efafa5823712",
+      "data\\derived\\context_v2\\extracted\\train-007.parquet": "a78a426aac6cba848f2fe49e0fe294dd7c34caba3fc1b6b68b668e23429d7d99",
+      "data\\derived\\context_v2\\extracted\\train-021.parquet": "6e9ee5fd8db51c462956b3ea2b14bab3fda0b74cc062d705087bb659db6490e7",
+      "data\\derived\\context_v2\\extracted\\train-026.parquet": "a6f120fd1eb7a5b28a9ae7d98c767eaa9b2fccbdc5b9889f5c63495f46ead715",
+      "data\\derived\\context_v2\\extracted\\train-027.parquet": "eccabe1608ab6a076570c44bf892ff46ca89448997e098e2cd94b731cced3225",
+      "data\\derived\\context_v2\\extracted\\train-055.parquet": "8901cfc782d95d37f472c02c3a792293ba1dc25880264ec9762398971de88506",
+      "data\\derived\\official_test_features.parquet": "ad525bfadc838c144d94a0ded2bf51e680233d8bb7a68556eb2c9534adfd8bf5"
+    },
+    "caveat": "Prior official-test cache contains original four identities but not canonical-site/normalized-text hashes; approximate kit overlap not ruled out."
+  },
+  "quality_by_label": [
+    {
+      "label": "benign",
+      "rows": 8154,
+      "html_truncated": 2941,
+      "parse_failed": 0,
+      "html_missing": 7,
+      "body_not_seen": 563,
+      "decode_fallback": 0,
+      "query_present": 324,
+      "active_password_page": 404,
+      "median_html_bytes": 169885.0,
+      "median_visible_chars": 3711.5000000000027,
+      "no_markup_hint": 19
+    },
+    {
+      "label": "phishing",
+      "rows": 7204,
+      "html_truncated": 902,
+      "parse_failed": 0,
+      "html_missing": 1,
+      "body_not_seen": 229,
+      "decode_fallback": 0,
+      "query_present": 540,
+      "active_password_page": 1426,
+      "median_html_bytes": 38595.0,
+      "median_visible_chars": 284.00000000000006,
+      "no_markup_hint": 6
+    }
+  ],
+  "slices": [
+    {
+      "slice": "all_scorable",
+      "rows": 15358,
+      "phishing_rows": 7204,
+      "benign_rows": 8154,
+      "tp": 6497,
+      "fp": 2548,
+      "fn": 707,
+      "tn": 5606,
+      "precision": 0.7182974018794914,
+      "recall": 0.9018600777345919,
+      "f1": 0.7996799803064804,
+      "false_positive_rate": 0.31248467010056413,
+      "accuracy": 0.7880583409298085,
+      "average_precision": 0.8734935194603262,
+      "roc_auc": 0.8827992587036038
+    },
+    {
+      "slice": "novel_connected",
+      "rows": 9735,
+      "phishing_rows": 4146,
+      "benign_rows": 5589,
+      "tp": 3736,
+      "fp": 2017,
+      "fn": 410,
+      "tn": 3572,
+      "precision": 0.6494003128802364,
+      "recall": 0.9011095031355524,
+      "f1": 0.7548237195676331,
+      "false_positive_rate": 0.36088745750581497,
+      "accuracy": 0.750693374422188,
+      "average_precision": 0.8489272782118343,
+      "roc_auc": 0.8701987191952494
+    },
+    {
+      "slice": "unique_URL_HTML_pairs",
+      "rows": 15337,
+      "phishing_rows": 7183,
+      "benign_rows": 8154,
+      "tp": 6477,
+      "fp": 2548,
+      "fn": 706,
+      "tn": 5606,
+      "precision": 0.7176731301939058,
+      "recall": 0.9017123764443826,
+      "f1": 0.7992349457058243,
+      "false_positive_rate": 0.31248467010056413,
+      "accuracy": 0.7878333442002999,
+      "average_precision": 0.8729285298609877,
+      "roc_auc": 0.8825714507767792
+    },
+    {
+      "slice": "query_present",
+      "rows": 864,
+      "phishing_rows": 540,
+      "benign_rows": 324,
+      "tp": 540,
+      "fp": 324,
+      "fn": 0,
+      "tn": 0,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693,
+      "false_positive_rate": 1.0,
+      "accuracy": 0.625,
+      "average_precision": 0.9010327582119515,
+      "roc_auc": 0.8324531321444902
+    },
+    {
+      "slice": "active_password_page",
+      "rows": 1830,
+      "phishing_rows": 1426,
+      "benign_rows": 404,
+      "tp": 1177,
+      "fp": 121,
+      "fn": 249,
+      "tn": 283,
+      "precision": 0.9067796610169492,
+      "recall": 0.8253856942496494,
+      "f1": 0.8641703377386197,
+      "false_positive_rate": 0.2995049504950495,
+      "accuracy": 0.7978142076502732,
+      "average_precision": 0.9545998161052258,
+      "roc_auc": 0.8425423187480038
+    },
+    {
+      "slice": "private_tenant",
+      "rows": 2933,
+      "phishing_rows": 2916,
+      "benign_rows": 17,
+      "tp": 2916,
+      "fp": 15,
+      "fn": 0,
+      "tn": 2,
+      "precision": 0.9948822927328557,
+      "recall": 1.0,
+      "f1": 0.9974345818368394,
+      "false_positive_rate": 0.8823529411764706,
+      "accuracy": 0.9948857824752813,
+      "average_precision": 0.9999184031964174,
+      "roc_auc": 0.9863027515532962
+    },
+    {
+      "slice": "HTML_truncated",
+      "rows": 3843,
+      "phishing_rows": 902,
+      "benign_rows": 2941,
+      "tp": 747,
+      "fp": 313,
+      "fn": 155,
+      "tn": 2628,
+      "precision": 0.7047169811320755,
+      "recall": 0.8281596452328159,
+      "f1": 0.7614678899082569,
+      "false_positive_rate": 0.10642638558313498,
+      "accuracy": 0.8782201405152225,
+      "average_precision": 0.8555157304078411,
+      "roc_auc": 0.9295049498978809
+    },
+    {
+      "slice": "body_not_in_prefix",
+      "rows": 792,
+      "phishing_rows": 229,
+      "benign_rows": 563,
+      "tp": 177,
+      "fp": 134,
+      "fn": 52,
+      "tn": 429,
+      "precision": 0.5691318327974276,
+      "recall": 0.7729257641921398,
+      "f1": 0.6555555555555556,
+      "false_positive_rate": 0.23801065719360567,
+      "accuracy": 0.7651515151515151,
+      "average_precision": 0.7060517558307783,
+      "roc_auc": 0.8243967516501586
+    },
+    {
+      "slice": "prior_domain_unseen",
+      "rows": 12345,
+      "phishing_rows": 5542,
+      "benign_rows": 6803,
+      "tp": 5089,
+      "fp": 2285,
+      "fn": 453,
+      "tn": 4518,
+      "precision": 0.6901274749118524,
+      "recall": 0.9182605557560447,
+      "f1": 0.7880148652833695,
+      "false_positive_rate": 0.33588122886961636,
+      "accuracy": 0.7782098015390847,
+      "average_precision": 0.8836104637162212,
+      "roc_auc": 0.8929890107814854
+    }
+  ],
+  "duplicate_URL_HTML_observations": 21,
+  "ingestion_timing": {
+    "mean_extract_predict_ms": 92.69086396666232,
+    "median_extract_predict_ms": 50.30345,
+    "p95_extract_predict_ms": 302.08896,
+    "note": "Per-page extraction/prediction inside two concurrent CPU ingestion workers; excludes ZIP read/decode. Not a service benchmark."
+  },
+  "classifier_refitted": false,
+  "threshold_retuned": false,
+  "upstream70_features_used": false,
+  "live_targets_visited": false,
+  "prior_official_test_identity_cache_read": true,
+  "prior_test_labels_or_predictions_used": false,
+  "limitations": [
+    "Independent corpus, not a forward-time test: captured Sep2024\u2013Aug2025.",
+    "Published labels are not independently reverified. Capture failures and source-specific collection artifacts may affect scores.",
+    "Reference overlap is audited using preserved exact/canonical identities; approximate phishing-kit overlap is not eliminated.",
+    "Primary and novel-subset prevalence differ and neither establishes production precision.",
+    "Static256KiB prefix extraction and frozen decoding are unchanged; no outcome-dependent filtering or retuning."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cache_key": "a709467ba2f14e021cce1137c9c789ba12ea1f0ff06563924b8bfb7176d3ed82",
+  "cache_identity": {
+    "protocol": 1,
+    "feature_table_sha256": "0fca2644dadac8f426602ba14261ed89f3f8d37894f510838f228ac24c083ffd",
+    "code_sha256": "b6b47861c57395ffc481e5f226255ad4f1c7427e00752238436787f2057d83f0",
+    "extractor_sha256": "024d0df2c2fcef9afaed62ffc075068eae56afcb2868c27b16203b76e99e6e3a",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "software": {
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "tldextract": "5.4.0"
+    },
+    "model_sha256": {
+      "xgboost": "7f3444ec21839019a0e329ebb4f0895e55b022b84f4611c4d26689a3a8f6e590",
+      "lightgbm": "4d3a4eab6610b5ea74a7f79f6dad807ecf00fa26a21a87553610d4b77aedf45c",
+      "catboost": "9d1bd79f0275ee9ad9aa6d13b0ef52a72b672bf5173ce4edb2905d4b018e70ca",
+      "random_forest": "9f6b5df91e93367bdb4652e5cb30dd26af148224162bf85dd703a3ac1788376a"
+    }
+  },
+  "results": [
+    {
+      "model": "Random forest",
+      "pages": 32,
+      "passes": 2,
+      "calls": 64,
+      "offline_pipeline_ms_p50": 60.55685,
+      "offline_pipeline_ms_p95": 155.95485999999997,
+      "extraction_ms_p50": 6.7214,
+      "classifier_ms_p50": 50.34725,
+      "source_html_bytes_p50": 38375.5,
+      "source_html_bytes_max": 1792607,
+      "cached_feature_values_reproduced": true,
+      "includes_static_extraction": true,
+      "excludes_network_queue_http_and_cold_start": true
+    },
+    {
+      "model": "XGBoost",
+      "pages": 32,
+      "passes": 2,
+      "calls": 64,
+      "offline_pipeline_ms_p50": 10.725349999999999,
+      "offline_pipeline_ms_p95": 111.31964999999991,
+      "extraction_ms_p50": 8.52005,
+      "classifier_ms_p50": 1.72385,
+      "source_html_bytes_p50": 38375.5,
+      "source_html_bytes_max": 1792607,
+      "cached_feature_values_reproduced": true,
+      "includes_static_extraction": true,
+      "excludes_network_queue_http_and_cold_start": true
+    },
+    {
+      "model": "LightGBM",
+      "pages": 32,
+      "passes": 2,
+      "calls": 64,
+      "offline_pipeline_ms_p50": 7.4893,
+      "offline_pipeline_ms_p95": 89.37120499999993,
+      "extraction_ms_p50": 6.2323,
+      "classifier_ms_p50": 0.93995,
+      "source_html_bytes_p50": 38375.5,
+      "source_html_bytes_max": 1792607,
+      "cached_feature_values_reproduced": true,
+      "includes_static_extraction": true,
+      "excludes_network_queue_http_and_cold_start": true
+    },
+    {
+      "model": "CatBoost",
+      "pages": 32,
+      "passes": 2,
+      "calls": 64,
+      "offline_pipeline_ms_p50": 8.215150000000001,
+      "offline_pipeline_ms_p95": 79.53116999999997,
+      "extraction_ms_p50": 6.3979,
+      "classifier_ms_p50": 1.5963,
+      "source_html_bytes_p50": 38375.5,
+      "source_html_bytes_max": 1792607,
+      "cached_feature_values_reproduced": true,
+      "includes_static_extraction": true,
+      "excludes_network_queue_http_and_cold_start": true
+    }
+  ],
+  "sample": "Seed 42: 16 benign and 16 phishing pages from existing validation; two passes per model, 256KiB parser cap.",
+  "sample_is_representative": false,
+  "official_test_split_accessed": false,
+  "note": "Offline URL+HTML bytes already in RAM, feature extraction, numeric row assembly, imputation and threshold. No network, HTTP, queues, concurrency or cold starts. Not service p95/RPS."
+}

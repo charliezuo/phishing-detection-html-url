@@ -1,0 +1,5 @@
+model,accuracy_delta_vs_random_forest,average_precision_delta_vs_random_forest,f1_delta_vs_random_forest,false_positive_rate_delta_vs_random_forest,fit_seconds_delta_vs_random_forest,single_feature_row_predict_ms_median_delta_vs_random_forest,inference_bundle_zip_bytes_delta_vs_random_forest,peak_training_scoring_sampled_rss_mib_delta_vs_random_forest
+Random forest,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+XGBoost,-0.013710368466152478,-0.003177492574073404,-0.01556892648744046,0.009630818619582662,-2.063233899883926,-37.5403,-2316147.0,-3.375
+LightGBM,-0.013710368466152478,0.0016586185730984582,-0.01556892648744046,0.009630818619582662,-2.174054400064051,-38.05775,-2242217.0,-6.71484375
+CatBoost,-0.00856898029134534,-0.005529750863609628,-0.008558797650940364,0.01765650080256822,6.058119100052863,-37.27655,-2331591.0,14.30078125

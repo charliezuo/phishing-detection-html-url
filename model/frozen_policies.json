@@ -1,0 +1,11 @@
+{
+  "policies": {
+    "full_augmented/lightgbm": {
+      "policies": {
+        "fixed_0_5": {
+          "threshold": 0.5
+        }
+      }
+    }
+  }
+}

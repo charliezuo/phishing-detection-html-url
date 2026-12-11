@@ -1,0 +1,66 @@
+{
+  "scope": "Post-test diagnostic error analysis; all 2965 FP reviewed statically; no retraining, retuning or causal improvement claim.",
+  "model_id": "lightgbm/selected",
+  "threshold": 0.6127130978498845,
+  "release_manifest_sha256": "c05f5dffaa85bc6900498267cb80ce4d9b701c840d1417913e313168eb7e9431",
+  "full_test_rows": 168060,
+  "cohorts": {
+    "FP": {
+      "rows": 2965,
+      "domains": 2530,
+      "html_bytes_median": 52613.0,
+      "visible_chars_median": 1181.0000000000005,
+      "score_min": 0.6127627713133534,
+      "score_median": 0.7821197977012825,
+      "score_p90": 0.9373015930530075,
+      "score_ge_0_9": 593,
+      "score_ge_0_99": 19
+    },
+    "TN": {
+      "rows": 88295,
+      "domains": 41633,
+      "html_bytes_median": 266068.0,
+      "visible_chars_median": 7087.000000000003,
+      "score_min": 0.00121752071611529,
+      "score_median": 0.01362237913962219,
+      "score_p90": 0.15466962947085636,
+      "score_ge_0_9": 0,
+      "score_ge_0_99": 0
+    },
+    "TP": {
+      "rows": 65099,
+      "domains": 31998,
+      "html_bytes_median": 24580.0,
+      "visible_chars_median": 1648.0000000000002,
+      "score_min": 0.6128261219885084,
+      "score_median": 0.9855543956322842,
+      "score_p90": 0.9983068389907652,
+      "score_ge_0_9": 52464,
+      "score_ge_0_99": 28789
+    },
+    "FN": {
+      "rows": 11701,
+      "domains": 4919,
+      "html_bytes_median": 66643.0,
+      "visible_chars_median": 4174.999999999999,
+      "score_min": 0.002431415023105338,
+      "score_median": 0.26182227765311444,
+      "score_p90": 0.547518466559112,
+      "score_ge_0_9": 0,
+      "score_ge_0_99": 0
+    }
+  },
+  "raw_review_cohorts": {
+    "FP": 2965,
+    "TN_random": 2000,
+    "TP_random": 2000,
+    "TN_hard": 1500,
+    "FN_random": 1000
+  },
+  "seed": 20261209,
+  "tree_shap_additivity_max_abs_error": 2.042810365310288e-14,
+  "models_changed": false,
+  "thresholds_changed": false,
+  "shap_note": "Native TreeSHAP contributions in raw log-odds, not causal explanations or calibrated probabilities.",
+  "raw_review_note": "Every FP plus seeded random TN/TP/FN and near-boundary TN controls; control summaries from raw review are sample descriptions."
+}

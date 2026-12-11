@@ -1,0 +1,5 @@
+partition,label,rows,ranked_rows,ranked_fraction,private_suffix_rows,shared_content_rows
+training,benign,2173,1802,0.8292682926829268,5,0
+training,phish,1659,468,0.2820976491862568,477,106
+development,benign,623,503,0.8073836276083467,4,0
+development,phish,544,175,0.32169117647058826,175,0

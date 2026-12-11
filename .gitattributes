@@ -1,0 +1,4 @@
+# Files are checksum-pinned; preserve their exact bytes across platforms.
+* -text
+*.png binary
+*.joblib binary

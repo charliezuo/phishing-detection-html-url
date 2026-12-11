@@ -1,0 +1,17 @@
+model,prevalence,implied_precision,false_positives_per_10000,missed_phishing_per_10000,assumption
+Random forest,0.001,0.025844545542541873,336.7415730337078,1.0661764705882348,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+Random forest,0.01,0.21117848668600053,333.70786516853934,10.66176470588235,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+Random forest,0.1,0.7465051258154707,303.3707865168539,106.6176470588235,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+Random forest,0.4661525278491859,0.9585798816568047,179.94858611825194,497.0008568980289,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+XGBoost,0.001,0.024391878549245124,336.7415730337078,1.5808823529411766,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+XGBoost,0.01,0.20146295655612118,333.70786516853934,15.808823529411764,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+XGBoost,0.1,0.7351127141568982,303.3707865168539,158.08823529411765,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+XGBoost,0.4661525278491859,0.9561586638830898,179.94858611825194,736.9323050556983,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+LightGBM,0.001,0.023358704210565785,352.77688603531305,1.5625,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+LightGBM,0.01,0.19442421720586706,349.59871589085077,15.625,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+LightGBM,0.1,0.7263894286824718,317.8170144462279,156.25,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+LightGBM,0.4661525278491859,0.9542619542619543,188.51756640959726,728.363324764353,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+CatBoost,0.001,0.023308999992321118,352.77688603531305,1.5808823529411766,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+CatBoost,0.01,0.19408284506647544,349.59871589085077,15.808823529411764,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+CatBoost,0.1,0.7259557405494522,317.8170144462279,158.08823529411765,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision
+CatBoost,0.4661525278491859,0.9541666666666667,188.51756640959726,736.9323050556983,Illustration: validation TPR/FPR transfer unchanged; not measured deployment precision

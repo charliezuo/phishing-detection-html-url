@@ -1,0 +1,28 @@
+{
+  "tests_passed": 91,
+  "raw_and_numeric_selected_subset_parity": {
+    "numeric_reload_max_abs_difference": 0.0,
+    "raw_page_max_abs_difference": 0.0,
+    "raw_pages": 32,
+    "warm_raw_page_ms_p50": 15.5749,
+    "warm_raw_page_ms_p95": 95.21161499999997,
+    "bundle_bytes": 448748,
+    "note": "Warm32-page local CPU sample; complete59-feature extraction still executes before projection. Not a serving SLA."
+  },
+  "exploratory_52_bundle": "artifacts\\models\\feature_selection_v3\\exploratory_52_bundle",
+  "exploratory_52_parity": {
+    "numeric_reload_max_abs_difference": 0.0,
+    "raw_page_max_abs_difference": 0.0,
+    "raw_pages": 32,
+    "warm_raw_page_ms_p50": 20.023899999999998,
+    "warm_raw_page_ms_p95": 119.345845,
+    "bundle_bytes": 450361,
+    "note": "Warm32-page local CPU sample; complete59-feature extraction still executes before projection. Not a serving SLA."
+  },
+  "exploratory_was_not_preselected": true,
+  "reordered_subset_rejected": true,
+  "selected_35_passes_development_retention": false,
+  "preferred_candidate_remains_full59": true,
+  "official_test_accessed": false,
+  "prior_releases_unchanged": true
+}

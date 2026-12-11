@@ -1,0 +1,16 @@
+{
+  "models": 4,
+  "same_35_features": true,
+  "RF_reference_reproduced": true,
+  "split_membership_verified": true,
+  "zero_identity_overlap": true,
+  "native_and_bundle_hashes_verified": true,
+  "saved_reload_probability_parity_verified": true,
+  "confusion_counts_and_accuracy_f1_verified": true,
+  "official_test_split_accessed": false,
+  "training_and_validation_rows": [
+    3832,
+    1167
+  ],
+  "worker_hash": "caff596b93ba235cd3df028b9af8d9648f7b51848aae7a374fa1eef21cbf2e0b"
+}

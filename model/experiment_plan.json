@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "new_dataset": "Phish360 author-provided Parquet release; class labels and official trainval/test paths preserved",
+  "source_manifest_sha256": "26b366ed0d948fc8361c6219c37a04c4bc269fba99c0375ed5992388e2e41fac",
+  "feature_count": 59,
+  "baseline_bundle": "artifacts/models/normalized_context_v2/context_expanded/lightgbm/bundle",
+  "threshold": 0.5,
+  "fractions": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "sampling_seeds": [
+    42,
+    123,
+    20261210
+  ],
+  "validation_group_seed": 20261210,
+  "split_protocol": "Reserve official Phish360 test; quarantine all training connected to test, then create20% group-disjoint validation from eligible trainval; quarantine base connected to validation. Exclude new training captures matching CompPhish or prior inspected test via URL/full HTML/prefix/normalized text identities. Prior domain overlap audited, not used as a benign label.",
+  "curve_protocol": "Baseline: purged old training only. Curve: same purged base + fixed eligible new phishing + nested cohort-stratified benign groups at0/25/50/75/100%. Three subset seeds; identical endpoints deduplicated. All59 features, fixed v1 LightGBM200rounds/15leaves/L2=1/balanced fitting weights; threshold0.5; no hyperparameter or threshold search.",
+  "final_test_protocol": "Only predeclared baseline and100% augmented model on official test after all curves frozen; additionally report test subset novel to all prior inspected identities. No seed/model chosen from test outcomes.",
+  "cohorts": "Query parameter present; login/SSO proxy from active password fields, auth paths or>=2SSO query keys; hosted-tenant proxy from private PSL/shared-content surfaces. Cohorts are not independent legitimacy labels.",
+  "compPhish_used_as_training_source": false,
+  "raw_redistribution": false,
+  "model_releases_overwritten": false
+}

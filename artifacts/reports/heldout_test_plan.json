@@ -1,0 +1,484 @@
+{
+  "protocol": 1,
+  "created_utc": "2026-12-08T20:44:01.118806+00:00",
+  "dataset": "phreshphish/phreshphish",
+  "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+  "test_files": [
+    {
+      "type": "file",
+      "oid": "2e3dbdd824f043a72f64f745202da53f09f7514b",
+      "size": 55340975,
+      "lfs": {
+        "oid": "9ae7908b64cc75669e4be4cbd0fec884ac2b3f4984211eacfbf013a2ada12851",
+        "size": 55340975,
+        "pointerSize": 133
+      },
+      "xetHash": "95cca6ab221484879aabd51c7c5b9a3fe26b3989215c704b8db8ed4375c356a6",
+      "path": "data/test-000.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f5c03cd8cd311ecc7db99bbb20178799c7526d8b",
+      "size": 349640343,
+      "lfs": {
+        "oid": "bb122ccb309436b92e7edf11792d53efdbde46c4b5d2ad7d39a7d48b50d2b00f",
+        "size": 349640343,
+        "pointerSize": 134
+      },
+      "xetHash": "a59b7fc73e4b19283818645c45cd021a504168eecf4ac7b482a63dffdb00a870",
+      "path": "data/test-001.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "60cbae3e613c99b327f1d13ee7513ec6cbe086dc",
+      "size": 309443239,
+      "lfs": {
+        "oid": "da3e9b1fb7e537ea951bb6e9ac68ae5a0c48e6590714f2b90ecf5dd96276d894",
+        "size": 309443239,
+        "pointerSize": 134
+      },
+      "xetHash": "489b159a0379c1f0d885acd217c1ffece8467378f2216f458e315940ac74d116",
+      "path": "data/test-002.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a866099ecb93b43f803e3b6b712c290617d212ef",
+      "size": 371223967,
+      "lfs": {
+        "oid": "c6157aeddfc5eff2728e88ccc61186464e4e6861bee0ae841a830be9ebc7cf17",
+        "size": 371223967,
+        "pointerSize": 134
+      },
+      "xetHash": "7cd95586508d3c9d64c8ac739d74a47f77c520243cb7e214a6989fb2bac57be4",
+      "path": "data/test-003.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "cc163dc001aa4cf6e4bb79b84d882f174356396a",
+      "size": 378348158,
+      "lfs": {
+        "oid": "b20de434400f3030dd711a1e4f6e012397d1c2889d575b21aa747f8c5ae04df1",
+        "size": 378348158,
+        "pointerSize": 134
+      },
+      "xetHash": "675a496dbbc2f756ea294a373f7117c588634c90d8b0c5924cda216667e043f2",
+      "path": "data/test-004.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "43e68d98d2d59800b4e5fb8217c42c2771fad594",
+      "size": 401642506,
+      "lfs": {
+        "oid": "19b0ecd6a657a11a3fb43dcb22e260eb5b5c8d7a0dcee880b4705a9ee2ef1c6f",
+        "size": 401642506,
+        "pointerSize": 134
+      },
+      "xetHash": "7a0058466aa1eb217fe606789a341ccb423a894e789067c230ce0a000e566dfc",
+      "path": "data/test-005.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8315e70ca139ca20e6b6fb934b9c83be549bd1dc",
+      "size": 421478326,
+      "lfs": {
+        "oid": "a34c4ad85cf863af950cad8251717cba3642ae0c0e7bd8ab245a29a63139d187",
+        "size": 421478326,
+        "pointerSize": 134
+      },
+      "xetHash": "bb6a8f468496f4dc1877d08019746e0de9fabee485de269ac03663e8648f7e9b",
+      "path": "data/test-006.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b1a26a54955c2e3979a79dd7b131fa8dee48cb8c",
+      "size": 454488388,
+      "lfs": {
+        "oid": "f91281ac9a8bbf39fe9146e115be5e74cf3d59719c2f06bb38178fbaa9d6719b",
+        "size": 454488388,
+        "pointerSize": 134
+      },
+      "xetHash": "c0ead25a973c68fee1bb1e21ae546235b729e82444cd1326056a32521afd9b35",
+      "path": "data/test-007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "32901f144649458d5fbc28284c069a87ced0f594",
+      "size": 456990152,
+      "lfs": {
+        "oid": "82e7216cef17bd78f83ee3339a980d0e09ef864c83f3e8222ef809b961821252",
+        "size": 456990152,
+        "pointerSize": 134
+      },
+      "xetHash": "5513a3b0a97fd4fc23a7e943c34d43064f6a6ae52d38f611c873fdfdfdda52b5",
+      "path": "data/test-008.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5c2eef296dbf9494916e62d06f162b3fdc45792f",
+      "size": 483918414,
+      "lfs": {
+        "oid": "a18e27d35f3a06983c1734f875093f45dbd041ea39e796f8d762f5712f800be6",
+        "size": 483918414,
+        "pointerSize": 134
+      },
+      "xetHash": "4a7cb990d8b81ca25ad850a2d16ea81e66da74bbddc7b99e003e7c07a80e8196",
+      "path": "data/test-009.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "001398822382a534ad587d370969c13261061743",
+      "size": 530323891,
+      "lfs": {
+        "oid": "b5d9ca33207b70e2c22aeef6cdec1f294a7ce5f843c6033e208c6f520c85cfdd",
+        "size": 530323891,
+        "pointerSize": 134
+      },
+      "xetHash": "5671769c5e645876f2276ee9039811b4479364726d6c3fb027fa22ff3ec91087",
+      "path": "data/test-010.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "ff5760f4509c2730d3532c5015ddb1fa90ea7f25",
+      "size": 500273254,
+      "lfs": {
+        "oid": "585cf9cfa0ddb54421bfccedb26590dd87426908e814f1290b1986c2e750f0e5",
+        "size": 500273254,
+        "pointerSize": 134
+      },
+      "xetHash": "e7438bba8fff9dd2031ed96b9439788c182297220a741ffc407f50f5e70eefc7",
+      "path": "data/test-011.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "22497534ef6435195d4e5871befcf48ae93c22c9",
+      "size": 524605977,
+      "lfs": {
+        "oid": "3bbffccd4269ac723febeacc01905b2d52d1f98242f5bf18a82093cc4f4cdf97",
+        "size": 524605977,
+        "pointerSize": 134
+      },
+      "xetHash": "2e9e43743495e39d9b12c1fa7c1a17dceafdc1775cbf057f89badd2b773f5ebb",
+      "path": "data/test-012.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "31950f6d1ad0bd3f18b0c5bf3a3486332d51f531",
+      "size": 497270955,
+      "lfs": {
+        "oid": "81daa4b68fca7b2df4d144145e80a09355d963e290d277c9976fb5a988b5e1f3",
+        "size": 497270955,
+        "pointerSize": 134
+      },
+      "xetHash": "98961f0e3fab2368b8dd83c637818fd54a7c0fa446f0752f4a2115bda479b9fb",
+      "path": "data/test-013.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "48e6d22154dc45dab3adec1fa87564a3e02fdd8a",
+      "size": 478593835,
+      "lfs": {
+        "oid": "8e30a3b2419604ce578f341392bd6e3878abdae38d7b3e38adb107bf2f557c03",
+        "size": 478593835,
+        "pointerSize": 134
+      },
+      "xetHash": "3ff42b2fcc5ea7373df53b487475a935b886f1dfafdb2a8956992391734c6983",
+      "path": "data/test-014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a23842e2fe5bceac0f73b684c2ed6e337384180a",
+      "size": 502425981,
+      "lfs": {
+        "oid": "9d2589e528116c862aba4eed4ce0b4778172e8b82f2ac3c4157153666bb68adc",
+        "size": 502425981,
+        "pointerSize": 134
+      },
+      "xetHash": "dfb6faf59a14d17d79ddb0eeb200e0a15cab0e7cc9bf19f52981b5cb184cf1c6",
+      "path": "data/test-015.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fca2a1bd07e6c8e24f5593692e51456a0fc829a6",
+      "size": 523758907,
+      "lfs": {
+        "oid": "3d9f97863ee0c88448487d4a13c4947951d62e65e571ed695e8bb69108995ba7",
+        "size": 523758907,
+        "pointerSize": 134
+      },
+      "xetHash": "a2bd9a73ceeee7fbe1de24a3bf62eb025dc701f252743f0d918d1866b66ed254",
+      "path": "data/test-016.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a8727e0d0e7eea196b48f3e6acb0a7f7b7b03357",
+      "size": 516672678,
+      "lfs": {
+        "oid": "66b916bc81a28f172ee807acedb497096993f64266459af8d785bc09d4d127d1",
+        "size": 516672678,
+        "pointerSize": 134
+      },
+      "xetHash": "af6ddb15cfb4d9dd60aa1d255cc0e3afae98374825296dc590c459bc800966ce",
+      "path": "data/test-017.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3a4d0c115fe30966f927d4b2d0aed0a5f9c9e62e",
+      "size": 567766583,
+      "lfs": {
+        "oid": "aaa23d30b1c242b94000b5243dfb855f715f95fdbc0fd345f9ec4d30aeda36b1",
+        "size": 567766583,
+        "pointerSize": 134
+      },
+      "xetHash": "a1c51cb58fe9448230b105d1fb176f5a2640cbca02f76376a4f3e6b70d1a742b",
+      "path": "data/test-018.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "630042096bd01f009fa9ef033021c84674faae9e",
+      "size": 504129805,
+      "lfs": {
+        "oid": "c7169aa4564a95e4950f05bc3281a66fe58f2b31eb1594b62a693de65da7508c",
+        "size": 504129805,
+        "pointerSize": 134
+      },
+      "xetHash": "c8e1128ad4a091efc2484b3345bf60819d83fee7e035b6c76103a96d5287158a",
+      "path": "data/test-019.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a7f5aa6f6c12f9c4684fb4f6b992a73011fb9961",
+      "size": 347423824,
+      "lfs": {
+        "oid": "77d312fe7dc92fc3b2ed208ab55b148b2032345091ad44d513b479241013d18e",
+        "size": 347423824,
+        "pointerSize": 134
+      },
+      "xetHash": "e493d8eebb3f78d2d07fb5bee5e3d0d053195ba7ee0a0d0b9f3818f91953060f",
+      "path": "data/test-020.parquet"
+    }
+  ],
+  "scope": "Full official test split, every source row; no deduplication or filtering in primary metrics.",
+  "download_budget_bytes": 10737418240,
+  "max_html_bytes": 262144,
+  "model_artifacts": {
+    "random_forest/original": {
+      "family": "random_forest",
+      "variant": "original",
+      "native_model": "artifacts/models/boosting_benchmark/random_forest/model.joblib",
+      "preprocessor": "artifacts/models/boosting_benchmark/random_forest/preprocessor.joblib",
+      "schema": "artifacts/models/boosting_benchmark/random_forest/feature_schema.json",
+      "bundle": "artifacts/models/boosting_benchmark/random_forest/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/boosting_benchmark/random_forest/model.joblib": "72832e85e82f32eab9e384a3d8fa4cb6effa6cf1bcef12fd5dc54d56dfb2a73d",
+        "artifacts/models/boosting_benchmark/random_forest/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/boosting_benchmark/random_forest/feature_schema.json": "904656a7e52ef6852a07e68985d2bda3999ad18da4ec151930ee42a5f115d6b5",
+        "artifacts/models/boosting_benchmark/random_forest/inference_bundle.zip": "9f6b5df91e93367bdb4652e5cb30dd26af148224162bf85dd703a3ac1788376a"
+      }
+    },
+    "xgboost/original": {
+      "family": "xgboost",
+      "variant": "original",
+      "native_model": "artifacts/models/boosting_benchmark/xgboost/model.ubj",
+      "preprocessor": "artifacts/models/boosting_benchmark/xgboost/preprocessor.joblib",
+      "schema": "artifacts/models/boosting_benchmark/xgboost/feature_schema.json",
+      "bundle": "artifacts/models/boosting_benchmark/xgboost/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/boosting_benchmark/xgboost/model.ubj": "5cf85c2b351d7ba56b3834f751057574d92c5cea1ac166abe40553f6e606fe60",
+        "artifacts/models/boosting_benchmark/xgboost/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/boosting_benchmark/xgboost/feature_schema.json": "9237a2c606a7b041ecaea40320467f390fcc02106345af37d5b1a9b56ab1eadb",
+        "artifacts/models/boosting_benchmark/xgboost/inference_bundle.zip": "91235d121aed36ae92dad698630bf2c97110c2a9bad0728285c1a8968f95cc31"
+      }
+    },
+    "xgboost/selected": {
+      "family": "xgboost",
+      "variant": "selected",
+      "native_model": "artifacts/models/precision_experiment/optimized/xgboost/model.ubj",
+      "preprocessor": "artifacts/models/precision_experiment/optimized/xgboost/preprocessor.joblib",
+      "schema": "artifacts/models/precision_experiment/optimized/xgboost/feature_schema.json",
+      "bundle": "artifacts/models/precision_experiment/optimized/xgboost/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/precision_experiment/optimized/xgboost/model.ubj": "5cf85c2b351d7ba56b3834f751057574d92c5cea1ac166abe40553f6e606fe60",
+        "artifacts/models/precision_experiment/optimized/xgboost/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/precision_experiment/optimized/xgboost/feature_schema.json": "4ac6f4d0b94fa1fe145ae4f8c159e54384d842a75894117b6a797a3a74e23099",
+        "artifacts/models/precision_experiment/optimized/xgboost/inference_bundle.zip": "7f3444ec21839019a0e329ebb4f0895e55b022b84f4611c4d26689a3a8f6e590"
+      }
+    },
+    "lightgbm/original": {
+      "family": "lightgbm",
+      "variant": "original",
+      "native_model": "artifacts/models/boosting_benchmark/lightgbm/model.txt",
+      "preprocessor": "artifacts/models/boosting_benchmark/lightgbm/preprocessor.joblib",
+      "schema": "artifacts/models/boosting_benchmark/lightgbm/feature_schema.json",
+      "bundle": "artifacts/models/boosting_benchmark/lightgbm/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/boosting_benchmark/lightgbm/model.txt": "7fa74f86746292ea6aa76fb4eca2c024f6f8f841c631f249246e9f813cf4a028",
+        "artifacts/models/boosting_benchmark/lightgbm/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/boosting_benchmark/lightgbm/feature_schema.json": "72d3375062b2606ebf4f4ae3877472eeb9807083afc5c1b1cb663da7508d0ea8",
+        "artifacts/models/boosting_benchmark/lightgbm/inference_bundle.zip": "2edf31b79da9130752bf209ccbf55408aa429a0b88ff5ce6dcc65ef8534808ab"
+      }
+    },
+    "lightgbm/selected": {
+      "family": "lightgbm",
+      "variant": "selected",
+      "native_model": "artifacts/models/precision_experiment/optimized/lightgbm/model.txt",
+      "preprocessor": "artifacts/models/precision_experiment/optimized/lightgbm/preprocessor.joblib",
+      "schema": "artifacts/models/precision_experiment/optimized/lightgbm/feature_schema.json",
+      "bundle": "artifacts/models/precision_experiment/optimized/lightgbm/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/precision_experiment/optimized/lightgbm/model.txt": "7fa74f86746292ea6aa76fb4eca2c024f6f8f841c631f249246e9f813cf4a028",
+        "artifacts/models/precision_experiment/optimized/lightgbm/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/precision_experiment/optimized/lightgbm/feature_schema.json": "bc30151263bda11eee8291701db176946f09fcd0f9407d104b19c0c25aa0e0ce",
+        "artifacts/models/precision_experiment/optimized/lightgbm/inference_bundle.zip": "4d3a4eab6610b5ea74a7f79f6dad807ecf00fa26a21a87553610d4b77aedf45c"
+      }
+    },
+    "catboost/original": {
+      "family": "catboost",
+      "variant": "original",
+      "native_model": "artifacts/models/boosting_benchmark/catboost/model.cbm",
+      "preprocessor": "artifacts/models/boosting_benchmark/catboost/preprocessor.joblib",
+      "schema": "artifacts/models/boosting_benchmark/catboost/feature_schema.json",
+      "bundle": "artifacts/models/boosting_benchmark/catboost/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/boosting_benchmark/catboost/model.cbm": "ab7c512f3d864509bd4ad4e3f69049b1e6e6e51d09568649fcd99d004a247b6d",
+        "artifacts/models/boosting_benchmark/catboost/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/boosting_benchmark/catboost/feature_schema.json": "9a747886bf361eca5961190e659e604788dd7ae64a407b5656aebaa6496c5eed",
+        "artifacts/models/boosting_benchmark/catboost/inference_bundle.zip": "8cc477e093e236f024b6bd327c2b6be7bd8836cbf5d8fe0594a22226e6fa1bb6"
+      }
+    },
+    "catboost/selected": {
+      "family": "catboost",
+      "variant": "selected",
+      "native_model": "artifacts/models/precision_experiment/optimized/catboost/model.cbm",
+      "preprocessor": "artifacts/models/precision_experiment/optimized/catboost/preprocessor.joblib",
+      "schema": "artifacts/models/precision_experiment/optimized/catboost/feature_schema.json",
+      "bundle": "artifacts/models/precision_experiment/optimized/catboost/inference_bundle.zip",
+      "sha256": {
+        "artifacts/models/precision_experiment/optimized/catboost/model.cbm": "7822529aba9a2ffc014d79b8973b6797e580cd24a78e8d4a7db58799f9b38d58",
+        "artifacts/models/precision_experiment/optimized/catboost/preprocessor.joblib": "3340b9de49c2d450b74569575886988557da6f04b8c63241349adbd15527abae",
+        "artifacts/models/precision_experiment/optimized/catboost/feature_schema.json": "85a645a2be4f988ef903f02a72bb6564056392387ebd16e134ee39c002a06b15",
+        "artifacts/models/precision_experiment/optimized/catboost/inference_bundle.zip": "9d1bd79f0275ee9ad9aa6d13b0ef52a72b672bf5173ce4edb2905d4b018e70ca"
+      }
+    }
+  },
+  "policies": [
+    {
+      "policy_id": "random_forest_original",
+      "model_id": "random_forest/original",
+      "model": "Random forest",
+      "variant": "original",
+      "threshold": 0.5,
+      "primary": true
+    },
+    {
+      "policy_id": "xgboost_original",
+      "model_id": "xgboost/original",
+      "model": "XGBoost",
+      "variant": "original",
+      "threshold": 0.5,
+      "primary": true
+    },
+    {
+      "policy_id": "xgboost_precision",
+      "model_id": "xgboost/selected",
+      "model": "XGBoost",
+      "variant": "precision_selected",
+      "threshold": 0.637117326259613,
+      "primary": true,
+      "development_precision": 0.9596602972399151,
+      "development_recall": 0.8308823529411765
+    },
+    {
+      "policy_id": "xgboost_safer",
+      "model_id": "xgboost/selected",
+      "model": "XGBoost",
+      "variant": "safer_diagnostic",
+      "threshold": 0.5879440307617188,
+      "primary": false
+    },
+    {
+      "policy_id": "lightgbm_original",
+      "model_id": "lightgbm/original",
+      "model": "LightGBM",
+      "variant": "original",
+      "threshold": 0.5,
+      "primary": true
+    },
+    {
+      "policy_id": "lightgbm_precision",
+      "model_id": "lightgbm/selected",
+      "model": "LightGBM",
+      "variant": "precision_selected",
+      "threshold": 0.6127130978498845,
+      "primary": true,
+      "development_precision": 0.9594882729211087,
+      "development_recall": 0.8272058823529411
+    },
+    {
+      "policy_id": "lightgbm_safer",
+      "model_id": "lightgbm/selected",
+      "model": "LightGBM",
+      "variant": "safer_diagnostic",
+      "threshold": 0.5787999328367387,
+      "primary": false
+    },
+    {
+      "policy_id": "catboost_original",
+      "model_id": "catboost/original",
+      "model": "CatBoost",
+      "variant": "original",
+      "threshold": 0.5,
+      "primary": true
+    },
+    {
+      "policy_id": "catboost_precision",
+      "model_id": "catboost/selected",
+      "model": "CatBoost",
+      "variant": "precision_selected",
+      "threshold": 0.5744883650376708,
+      "primary": true,
+      "development_precision": 0.9470468431771895,
+      "development_recall": 0.8547794117647058
+    },
+    {
+      "policy_id": "catboost_safer",
+      "model_id": "catboost/selected",
+      "model": "CatBoost",
+      "variant": "safer_diagnostic",
+      "threshold": 0.6048358210326746,
+      "primary": false
+    },
+    {
+      "policy_id": "catboost_selected_at_0_5",
+      "model_id": "catboost/selected",
+      "model": "CatBoost",
+      "variant": "selected_model_control",
+      "threshold": 0.5,
+      "primary": false
+    }
+  ],
+  "feature_extractor_sha256": "024d0df2c2fcef9afaed62ffc075068eae56afcb2868c27b16203b76e99e6e3a",
+  "development_selection_report_sha256": "e89117218b10bc94bf87f89a4e3d16c1eb2c88344bb99eaf715a56341db1790f",
+  "development_feature_table_sha256": "0fca2644dadac8f426602ba14261ed89f3f8d37894f510838f228ac24c083ffd",
+  "software": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "pyarrow": "26.0.1",
+    "tldextract": "5.4.0"
+  },
+  "selection": "Previously reported best development point per family within user five-point limit; frozen before test content access.",
+  "test_retuning_permitted": false,
+  "retraining_permitted": false,
+  "maximum_recall_loss_pp": 5,
+  "recall_guard": "Compare each precision policy with its original model on the SAME official test rows.",
+  "novelty_audit": "Also report test rows in connected identity groups not linked to any of the 5,000 development pilot rows.",
+  "uncertainty": "1000 connected-group bootstrap repetitions on primary full-split metrics; descriptive dependence-aware intervals.",
+  "source_code_sha256": {
+    "heldout_data.py": "b4f4ddbd9fd43f9003ce1ddd5b1295ad4634d4f21d0ed971569e9f400b8c19e6",
+    "heldout_worker.py": "369412f013f4b9cf73085366c8b439c018bcb74c0f104731673731f24fd1bef4",
+    "precision_core.py": "4ab778629bcb6dacb759a48a438cf12c597cf8f749b3c0e80f055bee197fc625"
+  }
+}

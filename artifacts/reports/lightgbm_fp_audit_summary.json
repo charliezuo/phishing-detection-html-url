@@ -1,0 +1,430 @@
+{
+  "scope": "Post-test diagnostic error analysis; all 2965 FP reviewed statically; no retraining, retuning or causal improvement claim.",
+  "model_id": "lightgbm/selected",
+  "threshold": 0.6127130978498845,
+  "release_manifest_sha256": "c05f5dffaa85bc6900498267cb80ce4d9b701c840d1417913e313168eb7e9431",
+  "full_test_rows": 168060,
+  "cohorts": {
+    "FP": {
+      "rows": 2965,
+      "domains": 2530,
+      "html_bytes_median": 52613.0,
+      "visible_chars_median": 1181.0000000000005,
+      "score_min": 0.6127627713133534,
+      "score_median": 0.7821197977012825,
+      "score_p90": 0.9373015930530075,
+      "score_ge_0_9": 593,
+      "score_ge_0_99": 19
+    },
+    "TN": {
+      "rows": 88295,
+      "domains": 41633,
+      "html_bytes_median": 266068.0,
+      "visible_chars_median": 7087.000000000003,
+      "score_min": 0.00121752071611529,
+      "score_median": 0.01362237913962219,
+      "score_p90": 0.15466962947085636,
+      "score_ge_0_9": 0,
+      "score_ge_0_99": 0
+    },
+    "TP": {
+      "rows": 65099,
+      "domains": 31998,
+      "html_bytes_median": 24580.0,
+      "visible_chars_median": 1648.0000000000002,
+      "score_min": 0.6128261219885084,
+      "score_median": 0.9855543956322842,
+      "score_p90": 0.9983068389907652,
+      "score_ge_0_9": 52464,
+      "score_ge_0_99": 28789
+    },
+    "FN": {
+      "rows": 11701,
+      "domains": 4919,
+      "html_bytes_median": 66643.0,
+      "visible_chars_median": 4174.999999999999,
+      "score_min": 0.002431415023105338,
+      "score_median": 0.26182227765311444,
+      "score_p90": 0.547518466559112,
+      "score_ge_0_9": 0,
+      "score_ge_0_99": 0
+    }
+  },
+  "raw_review_cohorts": {
+    "FP": 2965,
+    "TN_random": 2000,
+    "TP_random": 2000,
+    "TN_hard": 1500,
+    "FN_random": 1000
+  },
+  "seed": 20261209,
+  "tree_shap_additivity_max_abs_error": 2.042810365310288e-14,
+  "models_changed": false,
+  "thresholds_changed": false,
+  "shap_note": "Native TreeSHAP contributions in raw log-odds, not causal explanations or calibrated probabilities.",
+  "raw_review_note": "Every FP plus seeded random TN/TP/FN and near-boundary TN controls; control summaries from raw review are sample descriptions.",
+  "automated_static_review_all_false_positives": true,
+  "raw_false_positive_rows_reviewed": 2965,
+  "raw_comparison_rows_reviewed": 6500,
+  "all_raw_source_url_html_hashes_verified": true,
+  "review_hints": {
+    "error_or_challenge_hint": {
+      "count": 176,
+      "rate": 0.059359190556492414
+    },
+    "parked_or_default_hint": {
+      "count": 12,
+      "rate": 0.004047217537942664
+    },
+    "authentication_hint": {
+      "count": 1133,
+      "rate": 0.3821247892074199
+    },
+    "commerce_hint": {
+      "count": 98,
+      "rate": 0.03305227655986509
+    },
+    "content_hint": {
+      "count": 409,
+      "rate": 0.13794266441821249
+    },
+    "spa_shell_hint": {
+      "count": 243,
+      "rate": 0.08195615514333895
+    },
+    "body_not_captured": {
+      "count": 264,
+      "rate": 0.08903878583473862
+    },
+    "cross_site_password_form": {
+      "count": 3,
+      "rate": 0.001011804384485666
+    },
+    "same_site_password_form": {
+      "count": 449,
+      "rate": 0.15143338954468802
+    },
+    "external_nonpassword_form": {
+      "count": 76,
+      "rate": 0.025632377740303542
+    }
+  },
+  "benign_buckets": [
+    {
+      "bucket": "path_0_to_5_chars",
+      "benign_rows": 9145,
+      "false_positives": 1552,
+      "false_positive_rate": 0.16971022416621104,
+      "share_of_all_false_positives": 0.5234401349072513
+    },
+    {
+      "bucket": "path_over_30_chars",
+      "benign_rows": 41968,
+      "false_positives": 519,
+      "false_positive_rate": 0.012366565001906214,
+      "share_of_all_false_positives": 0.17504215851602023
+    },
+    {
+      "bucket": "five_or_fewer_links",
+      "benign_rows": 22708,
+      "false_positives": 1641,
+      "false_positive_rate": 0.0722652809582526,
+      "share_of_all_false_positives": 0.5534569983136594
+    },
+    {
+      "bucket": "html_at_most_64KiB",
+      "benign_rows": 15682,
+      "false_positives": 1634,
+      "false_positive_rate": 0.10419589338094631,
+      "share_of_all_false_positives": 0.5510961214165261
+    },
+    {
+      "bucket": "http_only",
+      "benign_rows": 532,
+      "false_positives": 153,
+      "false_positive_rate": 0.287593984962406,
+      "share_of_all_false_positives": 0.05160202360876897
+    },
+    {
+      "bucket": "has_query_parameters",
+      "benign_rows": 52,
+      "false_positives": 52,
+      "false_positive_rate": 1.0,
+      "share_of_all_false_positives": 0.017537942664418212
+    },
+    {
+      "bucket": "compact_landing_shape",
+      "benign_rows": 574,
+      "false_positives": 356,
+      "false_positive_rate": 0.6202090592334495,
+      "share_of_all_false_positives": 0.12006745362563238
+    }
+  ],
+  "extra_diagnostics": {
+    "text_normalization": [
+      {
+        "cohort": "FP",
+        "rows": 2965,
+        "original_visible_chars_median": 1181.0,
+        "normalized_visible_chars_median": 425.0,
+        "original_to_normalized_ratio_median": 2.316211878009631,
+        "normalized_text_under_100_chars": 816,
+        "formatting_whitespace_median": 0.5882352941176471
+      },
+      {
+        "cohort": "TN_random",
+        "rows": 2000,
+        "original_visible_chars_median": 6848.5,
+        "normalized_visible_chars_median": 3600.0,
+        "original_to_normalized_ratio_median": 1.8151948794854942,
+        "normalized_text_under_100_chars": 399,
+        "formatting_whitespace_median": 0.46565088091741297
+      },
+      {
+        "cohort": "TN_hard",
+        "rows": 1500,
+        "original_visible_chars_median": 1843.5,
+        "normalized_visible_chars_median": 702.5,
+        "original_to_normalized_ratio_median": 2.19672131147541,
+        "normalized_text_under_100_chars": 372,
+        "formatting_whitespace_median": 0.5573824731722268
+      },
+      {
+        "cohort": "TP_random",
+        "rows": 2000,
+        "original_visible_chars_median": 1562.0,
+        "normalized_visible_chars_median": 554.0,
+        "original_to_normalized_ratio_median": 2.110788334472545,
+        "normalized_text_under_100_chars": 440,
+        "formatting_whitespace_median": 0.5324786324786325
+      },
+      {
+        "cohort": "FN_random",
+        "rows": 1000,
+        "original_visible_chars_median": 4044.5,
+        "normalized_visible_chars_median": 1222.0,
+        "original_to_normalized_ratio_median": 3.6887378032169336,
+        "normalized_text_under_100_chars": 147,
+        "formatting_whitespace_median": 0.7329470893423147
+      }
+    ],
+    "training_coverage": [
+      {
+        "subset": "training",
+        "bucket": "short_path",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 1137,
+        "matching_benign_rows": 176,
+        "matching_phishing_rows": 961,
+        "phishing_fraction_in_bucket": 0.8452066842568162
+      },
+      {
+        "subset": "training",
+        "bucket": "small_html",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 1285,
+        "matching_benign_rows": 371,
+        "matching_phishing_rows": 914,
+        "phishing_fraction_in_bucket": 0.711284046692607
+      },
+      {
+        "subset": "training",
+        "bucket": "few_links",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 1703,
+        "matching_benign_rows": 551,
+        "matching_phishing_rows": 1152,
+        "phishing_fraction_in_bucket": 0.6764533176746917
+      },
+      {
+        "subset": "training",
+        "bucket": "compact_landing_shape",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 413,
+        "matching_benign_rows": 11,
+        "matching_phishing_rows": 402,
+        "phishing_fraction_in_bucket": 0.9733656174334141
+      },
+      {
+        "subset": "training",
+        "bucket": "query_parameters",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 130,
+        "matching_benign_rows": 0,
+        "matching_phishing_rows": 130,
+        "phishing_fraction_in_bucket": 1.0
+      },
+      {
+        "subset": "training",
+        "bucket": "http_only",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 219,
+        "matching_benign_rows": 16,
+        "matching_phishing_rows": 203,
+        "phishing_fraction_in_bucket": 0.9269406392694064
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "short_path",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 365,
+        "matching_benign_rows": 52,
+        "matching_phishing_rows": 313,
+        "phishing_fraction_in_bucket": 0.8575342465753425
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "small_html",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 516,
+        "matching_benign_rows": 119,
+        "matching_phishing_rows": 397,
+        "phishing_fraction_in_bucket": 0.7693798449612403
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "few_links",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 520,
+        "matching_benign_rows": 153,
+        "matching_phishing_rows": 367,
+        "phishing_fraction_in_bucket": 0.7057692307692308
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "compact_landing_shape",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 182,
+        "matching_benign_rows": 2,
+        "matching_phishing_rows": 180,
+        "phishing_fraction_in_bucket": 0.989010989010989
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "query_parameters",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 25,
+        "matching_benign_rows": 0,
+        "matching_phishing_rows": 25,
+        "phishing_fraction_in_bucket": 1.0
+      },
+      {
+        "subset": "development_validation",
+        "bucket": "http_only",
+        "total_rows": 1167,
+        "total_benign_rows": 623,
+        "matching_rows": 70,
+        "matching_benign_rows": 2,
+        "matching_phishing_rows": 68,
+        "phishing_fraction_in_bucket": 0.9714285714285714
+      },
+      {
+        "subset": "official_test",
+        "bucket": "short_path",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 59033,
+        "matching_benign_rows": 9145,
+        "matching_phishing_rows": 49888,
+        "phishing_fraction_in_bucket": 0.8450866464519845
+      },
+      {
+        "subset": "official_test",
+        "bucket": "small_html",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 70786,
+        "matching_benign_rows": 15682,
+        "matching_phishing_rows": 55104,
+        "phishing_fraction_in_bucket": 0.778459017319809
+      },
+      {
+        "subset": "official_test",
+        "bucket": "few_links",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 65980,
+        "matching_benign_rows": 22708,
+        "matching_phishing_rows": 43272,
+        "phishing_fraction_in_bucket": 0.6558351015459231
+      },
+      {
+        "subset": "official_test",
+        "bucket": "compact_landing_shape",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 23229,
+        "matching_benign_rows": 574,
+        "matching_phishing_rows": 22655,
+        "phishing_fraction_in_bucket": 0.9752895088036506
+      },
+      {
+        "subset": "official_test",
+        "bucket": "query_parameters",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 18450,
+        "matching_benign_rows": 52,
+        "matching_phishing_rows": 18398,
+        "phishing_fraction_in_bucket": 0.9971815718157182
+      },
+      {
+        "subset": "official_test",
+        "bucket": "http_only",
+        "total_rows": 168060,
+        "total_benign_rows": 91260,
+        "matching_rows": 12019,
+        "matching_benign_rows": 532,
+        "matching_phishing_rows": 11487,
+        "phishing_fraction_in_bucket": 0.9557367501456028
+      },
+      {
+        "subset": "training",
+        "bucket": "private_tenant_zero_subdomain",
+        "total_rows": 3832,
+        "total_benign_rows": 2173,
+        "matching_rows": 455,
+        "matching_benign_rows": 4,
+        "matching_phishing_rows": 451,
+        "phishing_fraction_in_bucket": 0.9912087912087912
+      }
+    ],
+    "controlled_whitespace_check": {
+      "only_original_feature_changed": "visible_log_chars",
+      "synthetic_cases": 12,
+      "maximum_paired_score_difference": 0.020603742806281966,
+      "normalized_readable_text_identical": true,
+      "scope": "Representation diagnostic only; not an improvement estimate"
+    }
+  },
+  "maximum_fp_count_for_one_domain": 87,
+  "private_case_ledger": "artifacts/private/lightgbm_fp_audit_2026-12-09/all_2965_false_positives.csv",
+  "private_review_html": "artifacts/private/lightgbm_fp_audit_2026-12-09/review.html",
+  "diagnostic_source_sha256": {
+    "lightgbm_fp_audit.py": "a09ec7fd3e3959cf4aaa36510d719de4ccae20cb11e16526df8e289c9328c1b1",
+    "fp_html_probe.py": "412e5433f158f25465cf3922602578bc1a4845ac3f111835b0b212637164914b",
+    "fp_feature_hypotheses.py": "2c77a96b916ba08eb6b8368fd3794ee9c895134c2b9786fd3dcf548126ef20c3"
+  },
+  "saved_release_archive_unchanged": true,
+  "limitations": [
+    "All official-test labels are dataset labels, not independently verified benign status.",
+    "Rule-based page hints overlap and can match phishing content too; they are not verified page categories.",
+    "Keyword page hints are English-centric and do not establish semantic categories for non-English captures.",
+    "Native TreeSHAP explains the existing score, not causes or effects of adding a feature.",
+    "Control raw pages are seeded samples; hard TNs are deliberately near the existing decision boundary.",
+    "Feature proposals informed by these inspected test errors must be developed on training/development data and evaluated independently.",
+    "Raw HTML is processed offline; JavaScript/rendered content, live domain ownership and reputation are not verified.",
+    "No new model was fitted and no precision improvement from feature engineering has been measured."
+  ]
+}

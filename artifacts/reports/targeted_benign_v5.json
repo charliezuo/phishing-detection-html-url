@@ -1,0 +1,816 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "version": 5,
+    "sources": [
+      "SSO-Monitor ground-truth-2023-06-13 landscape archive, at most300 seeded IdP HAR objects",
+      "Vercel first20 template catalog pages and Netlify catalog, at most180 linked detail pages"
+    ],
+    "label_policy": "Retain exact official IdP authentication host/path successful HTML responses; hosted demos explicitly linked from platform-curated template catalogs. These are provenance-based weak benign research labels, not independent security verdicts. No scores drive capture selection.",
+    "features": 59,
+    "model": "LightGBM200rounds,15leaves,learning_rate0.05,L2=1,min_data_in_leaf20,balanced class weights,seed42,CPU1",
+    "threshold": 0.5,
+    "new_benign_weight_multipliers": [
+      1,
+      3
+    ],
+    "split_seed": 20261210,
+    "split_policy": "Whole identity components stratified by SSO versus hosted category;20% groups test,20% validation,60% train with a fixed seeded shuffle. Private PSL tenant replaces coarse ICANN provider-root identity; canonical URL/full HTML/prefix HTML/site/normalized-text identities remain. Prior30313-row training is purged of validation/test-connected rows. Duplicate and contradictory training pairs removed before splits.",
+    "prior_exposure_policy": "Exclude new captures exactly matching previously inspected official-test/CompPhish capture identities. Prior Phish360 validation/test eligible regression subsets remove components touching either training source before predictions. Do not refit on prior validation/test or CompPhish.",
+    "selection": "Fit matched old-only baseline plus two augmentation weight candidates. Among candidates with prior-validation phishing recall at least baseline minus0.05, choose lowest macro FPR over new benign validation SSO/hosted cohorts, ties smaller multiplier. If neither passes, no augmentation qualifies. Threshold fixed; no other search.",
+    "final_assessment": "After sealing validation selection, evaluate only selected candidate, matched baseline and unchanged v4 frozen reference on new reserved benign test and common identity-eligible prior Phish360 test. New benign test estimates FPR only, not precision/recall. Prior test is a previously inspected regression benchmark, not a fresh independent phishing benchmark. No decisions changed from test outcomes.",
+    "raw_redistribution": false,
+    "model_releases_overwritten": false,
+    "requested_recall_loss_budget": 0.05
+  },
+  "protocol_sha256": "71c40bc05f409187f77bd38ef42e2431561b0cf30492359e2854fbefe9da7e8a",
+  "jobplan": {
+    "protocol_sha256": "71c40bc05f409187f77bd38ef42e2431561b0cf30492359e2854fbefe9da7e8a",
+    "partitions_sha256": {
+      "base": "23428b1e54e5b58c77ce8b85b18fd5be02d920a25a1525093be254c0e51403cd",
+      "new_train": "9b2aad99bfca54a4d300b61ec3f58cbd8285b4a3df089a06e9f98b8aaf31995f",
+      "validation": "6f80245c22a7fb375078bfe556ea352d55e321998172ed197d00a71a24dbcd10",
+      "test": "15186e3eb9f44dfbeb5146810bd0b3d213e22110af7a06db8f52e323e2b7b74a",
+      "prior_validation_eligible": "273fd135aa267119e859c3bb7272b462b1040a66313d89473de5d910feacda99",
+      "prior_test_eligible": "c7c6ed003f21f7d2b7acdc8ddaa534497f16d10ff74dde65dfd028d539c6d0e4"
+    },
+    "threshold": 0.5,
+    "columns": [
+      "url_log_chars",
+      "host_log_chars",
+      "path_log_chars",
+      "query_log_chars",
+      "path_depth",
+      "subdomain_count",
+      "url_digit_ratio",
+      "host_digit_ratio",
+      "host_entropy",
+      "hyphen_count",
+      "percent_escape_count",
+      "query_parameter_count",
+      "has_https",
+      "has_ip_host",
+      "has_punycode",
+      "has_nonascii_host",
+      "has_userinfo",
+      "auth_keyword_count",
+      "html_log_chars",
+      "visible_log_chars",
+      "title_log_chars",
+      "tag_count",
+      "form_count",
+      "password_input_count",
+      "hidden_input_count",
+      "external_form_count",
+      "external_form_ratio",
+      "link_count",
+      "external_link_ratio",
+      "empty_link_ratio",
+      "script_count",
+      "script_char_ratio",
+      "iframe_count",
+      "meta_refresh",
+      "login_terms_per_1k_chars",
+      "ctx_host_label_count",
+      "ctx_icann_subdomain_count",
+      "ctx_private_suffix",
+      "ctx_tenant_label_log_chars",
+      "ctx_tenant_digit_ratio",
+      "ctx_tenant_entropy",
+      "ctx_word_log_count",
+      "ctx_text_density",
+      "ctx_html_missing",
+      "ctx_html_truncated",
+      "ctx_html_parse_failed",
+      "ctx_body_seen",
+      "ctx_app_mount_hint",
+      "ctx_challenge_hint",
+      "ctx_search_form_count",
+      "ctx_contact_form_count",
+      "ctx_password_form_count",
+      "ctx_active_password_input_count",
+      "ctx_cross_site_password_form_count",
+      "ctx_same_site_password_form_count",
+      "ctx_hidden_password_input_count",
+      "ctx_disabled_password_input_count",
+      "ctx_formless_password_input_count",
+      "ctx_capture_fraction"
+    ],
+    "implementation_sha256": {
+      "src/targeted_data.py": "d470735ca8b71099c4e66089ead846c492f47cc91e51979e6c1ec07c85542732",
+      "src/targeted_experiment.py": "097bc702e43f51adfc34476adf4e6fd95d3d5133a7b5f39724db97c1f2364fe1",
+      "src/targeted_acquire.py": "94f2de76630f228c20a16ea069835bbb1463a7c47726e315dcd16cc580cb2c49"
+    },
+    "jobs": {
+      "matched_old_only": {
+        "rows": 30205,
+        "membership_sha256": "6583a6b87243efe438568bc25c18b556a1630295627e88933303f70c37b3e103",
+        "multiplier": 1
+      },
+      "augmented_x1": {
+        "rows": 30526,
+        "membership_sha256": "67ba8826ffab7f3aefd7b4e8a54b5972f6f57bc25047ece12da54b7d02a5e2ae",
+        "multiplier": 1
+      },
+      "augmented_x3": {
+        "rows": 30526,
+        "membership_sha256": "67ba8826ffab7f3aefd7b4e8a54b5972f6f57bc25047ece12da54b7d02a5e2ae",
+        "multiplier": 3
+      }
+    }
+  },
+  "acquisition": {
+    "rows": 565,
+    "by_kind": {
+      "sso_provider_html": 472,
+      "platform_curated_hosted_demo": 93
+    },
+    "sources": [
+      {
+        "tasks": 351,
+        "selected_har_objects": 300,
+        "archive_tag": "ground-truth-2023-06-13"
+      },
+      {
+        "catalog_pages": 21,
+        "template_details": 180,
+        "demo_seeds": 115
+      }
+    ],
+    "captures_sha256": "c13590a0c04e73b9c43f11138e64afe9a23b456dd8856bb4ce17580d9742655b",
+    "driver_sha256": "94f2de76630f228c20a16ea069835bbb1463a7c47726e315dcd16cc580cb2c49",
+    "source_links": [
+      "https://sso-monitor.me/",
+      "https://sso-monitor.me/openapi.json",
+      "https://vercel.com/templates",
+      "https://www.netlify.com/templates/"
+    ],
+    "raw_redistribution": false,
+    "notes": "Capture URLs/HTML and HAR archives remain private. Benignness is a provenance-based research assumption; SSO archive does not supply anti-phishing ground truth. No authentication, form submission or script execution performed.",
+    "failures_aggregate": {
+      "count": 39,
+      "by_reason": {
+        "ReadTimeout": 16,
+        "ValueError": 4,
+        "HTTPStatusError": 19
+      }
+    }
+  },
+  "partition": {
+    "prior_training_rows": 30213,
+    "prior_training_purged_for_new_assessments": 8,
+    "base_retained": 30205,
+    "prior_capture_matches_excluded": 0,
+    "training_deduplication": {
+      "contradictory_training_rows": 0,
+      "duplicate_training_rows": 0
+    },
+    "screening": {
+      "captured_rows": 565,
+      "screened_rows": 389,
+      "rejected": 176,
+      "identity": {
+        "captures_sha256": "c13590a0c04e73b9c43f11138e64afe9a23b456dd8856bb4ce17580d9742655b",
+        "extractor_sha256": "d470735ca8b71099c4e66089ead846c492f47cc91e51979e6c1ec07c85542732",
+        "frozen_bundle_manifest_sha256": "93696e3686f6a8288970f5d168e62b5d9ad5ccd823ab0d62bbf247c1e0af9930"
+      },
+      "screening": "Exact official IdP authentication hosts/path; platform-catalog provenance for hosted demos. No score-based filtering.",
+      "rejections_aggregate": {
+        "count": 176,
+        "by_reason": {
+          "not an approved exact IdP authentication host/path": 176
+        }
+      }
+    },
+    "populations": [
+      {
+        "population": "base",
+        "rows": 30205,
+        "benign": 18002,
+        "phishing": 12203,
+        "groups": 20808,
+        "sso": 0,
+        "hosted": 0
+      },
+      {
+        "population": "new_train",
+        "rows": 321,
+        "benign": 321,
+        "phishing": 0,
+        "groups": 60,
+        "sso": 266,
+        "hosted": 55
+      },
+      {
+        "population": "validation",
+        "rows": 25,
+        "benign": 25,
+        "phishing": 0,
+        "groups": 20,
+        "sso": 7,
+        "hosted": 18
+      },
+      {
+        "population": "test",
+        "rows": 41,
+        "benign": 41,
+        "phishing": 0,
+        "groups": 20,
+        "sso": 23,
+        "hosted": 18
+      },
+      {
+        "population": "prior_validation_eligible",
+        "rows": 1509,
+        "benign": 959,
+        "phishing": 550,
+        "groups": 1296,
+        "sso": 0,
+        "hosted": 0
+      },
+      {
+        "population": "prior_test_eligible",
+        "rows": 2762,
+        "benign": 1491,
+        "phishing": 1271,
+        "groups": 2279,
+        "sso": 0,
+        "hosted": 0
+      }
+    ],
+    "grouping": "Private PSL tenant replaces ICANN provider root; all remaining six identities and cross-row bridges retained. Identity graph includes previous validation/test.",
+    "partitions_sha256": {
+      "base": "23428b1e54e5b58c77ce8b85b18fd5be02d920a25a1525093be254c0e51403cd",
+      "new_train": "9b2aad99bfca54a4d300b61ec3f58cbd8285b4a3df089a06e9f98b8aaf31995f",
+      "validation": "6f80245c22a7fb375078bfe556ea352d55e321998172ed197d00a71a24dbcd10",
+      "test": "15186e3eb9f44dfbeb5146810bd0b3d213e22110af7a06db8f52e323e2b7b74a",
+      "prior_validation_eligible": "273fd135aa267119e859c3bb7272b462b1040a66313d89473de5d910feacda99",
+      "prior_test_eligible": "c7c6ed003f21f7d2b7acdc8ddaa534497f16d10ff74dde65dfd028d539c6d0e4"
+    }
+  },
+  "selection": {
+    "selected": "augmented_x3",
+    "qualified_augmentation": true,
+    "threshold": 0.5,
+    "results": {
+      "matched_old_only": {
+        "jobplan_sha256": "5a2ed19155c7958bc2158c5fe97b3d732cc1fcd43da7125b490bd348d1327ab9",
+        "multiplier": 1,
+        "fit_seconds": 3.8975211998913437,
+        "training_rows": 30205,
+        "params": {
+          "objective": "binary",
+          "metric": "binary_logloss",
+          "boosting_type": "gbdt",
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "min_data_in_leaf": 20,
+          "lambda_l2": 1.0,
+          "feature_fraction": 1.0,
+          "bagging_fraction": 1.0,
+          "bagging_freq": 0,
+          "num_threads": 1,
+          "device_type": "cpu",
+          "seed": 42,
+          "deterministic": true,
+          "force_col_wise": true,
+          "verbosity": -1
+        },
+        "target_validation": [
+          {
+            "slice": "all",
+            "rows": 25,
+            "false_positives": 25,
+            "false_positive_rate": 1.0,
+            "wilson95": [
+              0.8668035060468213,
+              1.0
+            ],
+            "groups": 20
+          },
+          {
+            "slice": "sso_provider_html",
+            "rows": 7,
+            "false_positives": 7,
+            "false_positive_rate": 1.0,
+            "wilson95": [
+              0.6456611570247934,
+              1.0
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "hosted_demos",
+            "rows": 18,
+            "false_positives": 18,
+            "false_positive_rate": 1.0,
+            "wilson95": [
+              0.8241154494176252,
+              1.0
+            ],
+            "groups": 18
+          },
+          {
+            "slice": "query_present",
+            "rows": 7,
+            "false_positives": 7,
+            "false_positive_rate": 1.0,
+            "wilson95": [
+              0.6456611570247934,
+              1.0
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "strict_sso_query",
+            "rows": 0,
+            "false_positives": 0,
+            "false_positive_rate": null,
+            "wilson95": null,
+            "groups": 0
+          }
+        ],
+        "prior_validation": {
+          "rows": 1509,
+          "phishing_rows": 550,
+          "benign_rows": 959,
+          "tp": 517,
+          "fp": 73,
+          "fn": 33,
+          "tn": 886,
+          "precision": 0.8762711864406779,
+          "recall": 0.94,
+          "f1": 0.9070175438596492,
+          "false_positive_rate": 0.07612095933263817,
+          "accuracy": 0.9297548045062956,
+          "average_precision": 0.974104985865519,
+          "roc_auc": 0.9822125319935539
+        },
+        "files": {
+          "model.txt": "d3a1e5350997abca57a82fdabacc2572c430031915460a48c96803ee67e993b8",
+          "imputer.joblib": "175e6c24da74815d80b6ffa22463f31e767665488d70cf69dfcedb3e96760e1e",
+          "private_membership.parquet": "07117e313d956fd0d353df46f1e9f97abf8df2c96bebe3b926ae2a101df98028"
+        }
+      },
+      "augmented_x1": {
+        "jobplan_sha256": "5a2ed19155c7958bc2158c5fe97b3d732cc1fcd43da7125b490bd348d1327ab9",
+        "multiplier": 1,
+        "fit_seconds": 7.287746699992567,
+        "training_rows": 30526,
+        "params": {
+          "objective": "binary",
+          "metric": "binary_logloss",
+          "boosting_type": "gbdt",
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "min_data_in_leaf": 20,
+          "lambda_l2": 1.0,
+          "feature_fraction": 1.0,
+          "bagging_fraction": 1.0,
+          "bagging_freq": 0,
+          "num_threads": 1,
+          "device_type": "cpu",
+          "seed": 42,
+          "deterministic": true,
+          "force_col_wise": true,
+          "verbosity": -1
+        },
+        "target_validation": [
+          {
+            "slice": "all",
+            "rows": 25,
+            "false_positives": 18,
+            "false_positive_rate": 0.72,
+            "wilson95": [
+              0.5242302810344169,
+              0.8571632616261843
+            ],
+            "groups": 20
+          },
+          {
+            "slice": "sso_provider_html",
+            "rows": 7,
+            "false_positives": 2,
+            "false_positive_rate": 0.2857142857142857,
+            "wilson95": [
+              0.0822171657090155,
+              0.6410709098517873
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "hosted_demos",
+            "rows": 18,
+            "false_positives": 16,
+            "false_positive_rate": 0.8888888888888888,
+            "wilson95": [
+              0.6719975513339578,
+              0.9689811315464172
+            ],
+            "groups": 18
+          },
+          {
+            "slice": "query_present",
+            "rows": 7,
+            "false_positives": 2,
+            "false_positive_rate": 0.2857142857142857,
+            "wilson95": [
+              0.0822171657090155,
+              0.6410709098517873
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "strict_sso_query",
+            "rows": 0,
+            "false_positives": 0,
+            "false_positive_rate": null,
+            "wilson95": null,
+            "groups": 0
+          }
+        ],
+        "prior_validation": {
+          "rows": 1509,
+          "phishing_rows": 550,
+          "benign_rows": 959,
+          "tp": 515,
+          "fp": 74,
+          "fn": 35,
+          "tn": 885,
+          "precision": 0.8743633276740238,
+          "recall": 0.9363636363636364,
+          "f1": 0.9043020193151887,
+          "false_positive_rate": 0.07716371220020855,
+          "accuracy": 0.927766732935719,
+          "average_precision": 0.9751640669466348,
+          "roc_auc": 0.9836117167504029
+        },
+        "files": {
+          "model.txt": "8bc88670689667fdd22b0fee62ea254458bb719242587192e5e87d4631b51383",
+          "imputer.joblib": "17a970380e3ac4adeeec392ec5eb62cd94fe780358fad261771679a884206a69",
+          "private_membership.parquet": "68e76fae6dddf7f4bd79f2f24d88bf765249c4280ab8369cb89551f1bf2517b9"
+        },
+        "recall_guard_pass": true,
+        "macro_target_fpr": 0.5873015873015872
+      },
+      "augmented_x3": {
+        "jobplan_sha256": "5a2ed19155c7958bc2158c5fe97b3d732cc1fcd43da7125b490bd348d1327ab9",
+        "multiplier": 3,
+        "fit_seconds": 4.2008269999641925,
+        "training_rows": 30526,
+        "params": {
+          "objective": "binary",
+          "metric": "binary_logloss",
+          "boosting_type": "gbdt",
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "min_data_in_leaf": 20,
+          "lambda_l2": 1.0,
+          "feature_fraction": 1.0,
+          "bagging_fraction": 1.0,
+          "bagging_freq": 0,
+          "num_threads": 1,
+          "device_type": "cpu",
+          "seed": 42,
+          "deterministic": true,
+          "force_col_wise": true,
+          "verbosity": -1
+        },
+        "target_validation": [
+          {
+            "slice": "all",
+            "rows": 25,
+            "false_positives": 10,
+            "false_positive_rate": 0.4,
+            "wilson95": [
+              0.23403057664190918,
+              0.5926087221487266
+            ],
+            "groups": 20
+          },
+          {
+            "slice": "sso_provider_html",
+            "rows": 7,
+            "false_positives": 2,
+            "false_positive_rate": 0.2857142857142857,
+            "wilson95": [
+              0.0822171657090155,
+              0.6410709098517873
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "hosted_demos",
+            "rows": 18,
+            "false_positives": 8,
+            "false_positive_rate": 0.4444444444444444,
+            "wilson95": [
+              0.24559231101389126,
+              0.6628393057174837
+            ],
+            "groups": 18
+          },
+          {
+            "slice": "query_present",
+            "rows": 7,
+            "false_positives": 2,
+            "false_positive_rate": 0.2857142857142857,
+            "wilson95": [
+              0.0822171657090155,
+              0.6410709098517873
+            ],
+            "groups": 2
+          },
+          {
+            "slice": "strict_sso_query",
+            "rows": 0,
+            "false_positives": 0,
+            "false_positive_rate": null,
+            "wilson95": null,
+            "groups": 0
+          }
+        ],
+        "prior_validation": {
+          "rows": 1509,
+          "phishing_rows": 550,
+          "benign_rows": 959,
+          "tp": 519,
+          "fp": 79,
+          "fn": 31,
+          "tn": 880,
+          "precision": 0.8678929765886287,
+          "recall": 0.9436363636363636,
+          "f1": 0.9041811846689896,
+          "false_positive_rate": 0.08237747653806048,
+          "accuracy": 0.9271040424121935,
+          "average_precision": 0.9747211144950195,
+          "roc_auc": 0.9834733150061618
+        },
+        "files": {
+          "model.txt": "a2861cb8f298e71b70f9287d0cf7415d19a6563cb59066951b9eaf2aa3f93352",
+          "imputer.joblib": "17a970380e3ac4adeeec392ec5eb62cd94fe780358fad261771679a884206a69",
+          "private_membership.parquet": "68e76fae6dddf7f4bd79f2f24d88bf765249c4280ab8369cb89551f1bf2517b9"
+        },
+        "recall_guard_pass": true,
+        "macro_target_fpr": 0.36507936507936506
+      }
+    },
+    "jobplan_sha256": "5a2ed19155c7958bc2158c5fe97b3d732cc1fcd43da7125b490bd348d1327ab9"
+  },
+  "final": {
+    "frozen_v4": {
+      "target_test": [
+        {
+          "slice": "all",
+          "rows": 41,
+          "false_positives": 41,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.9143295511310926,
+            1.0
+          ],
+          "groups": 20
+        },
+        {
+          "slice": "sso_provider_html",
+          "rows": 23,
+          "false_positives": 23,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8568788745827374,
+            1.0
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "hosted_demos",
+          "rows": 18,
+          "false_positives": 18,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8241154494176252,
+            1.0
+          ],
+          "groups": 18
+        },
+        {
+          "slice": "query_present",
+          "rows": 23,
+          "false_positives": 23,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8568788745827374,
+            1.0
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "strict_sso_query",
+          "rows": 17,
+          "false_positives": 17,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8156763396284354,
+            1.0
+          ],
+          "groups": 2
+        }
+      ],
+      "prior_test_regression": {
+        "rows": 2762,
+        "phishing_rows": 1271,
+        "benign_rows": 1491,
+        "tp": 1146,
+        "fp": 85,
+        "fn": 125,
+        "tn": 1406,
+        "precision": 0.9309504467912266,
+        "recall": 0.9016522423288749,
+        "f1": 0.9160671462829736,
+        "false_positive_rate": 0.05700871898054997,
+        "accuracy": 0.9239681390296887,
+        "average_precision": 0.9764035238781016,
+        "roc_auc": 0.9786355162182115
+      },
+      "target_group_bootstrap95": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "valid_repeats": 1000
+      }
+    },
+    "matched_old_only": {
+      "target_test": [
+        {
+          "slice": "all",
+          "rows": 41,
+          "false_positives": 41,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.9143295511310926,
+            1.0
+          ],
+          "groups": 20
+        },
+        {
+          "slice": "sso_provider_html",
+          "rows": 23,
+          "false_positives": 23,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8568788745827374,
+            1.0
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "hosted_demos",
+          "rows": 18,
+          "false_positives": 18,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8241154494176252,
+            1.0
+          ],
+          "groups": 18
+        },
+        {
+          "slice": "query_present",
+          "rows": 23,
+          "false_positives": 23,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8568788745827374,
+            1.0
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "strict_sso_query",
+          "rows": 17,
+          "false_positives": 17,
+          "false_positive_rate": 1.0,
+          "wilson95": [
+            0.8156763396284354,
+            1.0
+          ],
+          "groups": 2
+        }
+      ],
+      "prior_test_regression": {
+        "rows": 2762,
+        "phishing_rows": 1271,
+        "benign_rows": 1491,
+        "tp": 1146,
+        "fp": 84,
+        "fn": 125,
+        "tn": 1407,
+        "precision": 0.9317073170731708,
+        "recall": 0.9016522423288749,
+        "f1": 0.9164334266293482,
+        "false_positive_rate": 0.056338028169014086,
+        "accuracy": 0.9243301955104997,
+        "average_precision": 0.9766597475636308,
+        "roc_auc": 0.9789969821551918
+      },
+      "target_group_bootstrap95": {
+        "lower": 1.0,
+        "upper": 1.0,
+        "valid_repeats": 1000
+      }
+    },
+    "selected": {
+      "target_test": [
+        {
+          "slice": "all",
+          "rows": 41,
+          "false_positives": 7,
+          "false_positive_rate": 0.17073170731707318,
+          "wilson95": [
+            0.08525143995273898,
+            0.31262909954629764
+          ],
+          "groups": 20
+        },
+        {
+          "slice": "sso_provider_html",
+          "rows": 23,
+          "false_positives": 0,
+          "false_positive_rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.14312112541726274
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "hosted_demos",
+          "rows": 18,
+          "false_positives": 7,
+          "false_positive_rate": 0.3888888888888889,
+          "wilson95": [
+            0.20304991926931162,
+            0.6138133141934384
+          ],
+          "groups": 18
+        },
+        {
+          "slice": "query_present",
+          "rows": 23,
+          "false_positives": 0,
+          "false_positive_rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.14312112541726274
+          ],
+          "groups": 2
+        },
+        {
+          "slice": "strict_sso_query",
+          "rows": 17,
+          "false_positives": 0,
+          "false_positive_rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.18432366037156456
+          ],
+          "groups": 2
+        }
+      ],
+      "prior_test_regression": {
+        "rows": 2762,
+        "phishing_rows": 1271,
+        "benign_rows": 1491,
+        "tp": 1141,
+        "fp": 91,
+        "fn": 130,
+        "tn": 1400,
+        "precision": 0.9261363636363636,
+        "recall": 0.8977183320220299,
+        "f1": 0.9117059528565721,
+        "false_positive_rate": 0.06103286384976526,
+        "accuracy": 0.9199855177407675,
+        "average_precision": 0.9752624229502973,
+        "roc_auc": 0.977952688594193
+      },
+      "target_group_bootstrap95": {
+        "lower": 0.05434048178613396,
+        "upper": 0.45,
+        "valid_repeats": 1000
+      }
+    }
+  },
+  "raw_parity_pages": 20,
+  "reload_max_score_error": 0.0,
+  "frozen_v4_manifest_unchanged": true,
+  "frozen_v4_manifest_sha256": "db693bfe485ecfbc4fcafe640b7985b1891613b6b48c94845608e9360616e877",
+  "selected_bundle_manifest_sha256": "01d3ca2ae7b221ff3cea0570f4986fda6a14b0727662ee88911f500378c7eb7e",
+  "limitations": [
+    "New targeted test contains benign captures only; its FPR is measurable but phishing recall and deployment precision are not.",
+    "SSO responses and platform-curated demos have provenance-based weak labels; official hosting and SSO presence do not guarantee harmless behavior.",
+    "SSO provider domains stay in whole connected groups; test may hold out an entire provider. Hosted tenants use private PSL-aware identities.",
+    "Prior Phish360 test has already been inspected and is used only as an identity-eligible regression benchmark.",
+    "Archive2023 SSO and current hosted-demo capture styles differ; capture/source shortcuts can remain.",
+    "Static HTML cannot verify an entire SSO flow, consent safety or dynamic application behavior."
+  ],
+  "public_export_note": "Per-record acquisition failures and screening rejections are retained locally; only aggregate reason counts are published."
+}

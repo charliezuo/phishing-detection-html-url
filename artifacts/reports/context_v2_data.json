@@ -1,0 +1,177 @@
+{
+  "source_plan": {
+    "schema_version": 1,
+    "dataset": "phreshphish/phreshphish",
+    "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+    "seed": 20261209,
+    "source_manifest_sha256": "741af682c4e8a7465f4cfb3aa6601a53418595338a89ad044b2c1ab04a06f404",
+    "extra_download_budget_bytes": 2147483648,
+    "additional_source_bytes": 2039136924,
+    "extra_shards": [
+      "data/train-027.parquet",
+      "data/train-026.parquet",
+      "data/train-021.parquet",
+      "data/train-007.parquet"
+    ],
+    "source_files": [
+      {
+        "type": "file",
+        "oid": "ef2512ca88e0e7fc2a1e9f57cbbd822ffd75f51b",
+        "size": 49639686,
+        "lfs": {
+          "oid": "9a9c693a95daeddb127c4446df4c5673b3f1a39e457ffe964b9849069bd739fe",
+          "size": 49639686,
+          "pointerSize": 133
+        },
+        "xetHash": "314b0802f4c8b2a069d2a0d74e68fc14cc0bc22751a390e01c2186650c7cdaa1",
+        "path": "data/train-000.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "489f658ff5db218b71fcd13a282f248e3c3ef056",
+        "size": 322018201,
+        "lfs": {
+          "oid": "260cb9c93299f6b244d48321fe115523159770f4e73446b382473628c6e81d74",
+          "size": 322018201,
+          "pointerSize": 134
+        },
+        "xetHash": "6429b380e43dcf8850759dfe205f8b6d2f219c7c236e5891718998b2390454c0",
+        "path": "data/train-001.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "0e3abb9d3d26f6360f15e4c8b57959af8f1f12f8",
+        "size": 20213199,
+        "lfs": {
+          "oid": "205a7e1cf4fb11032683e90fdbd1c13ddc9d9dd86109658d13e69929b53b31d0",
+          "size": 20213199,
+          "pointerSize": 133
+        },
+        "xetHash": "225f0d68be7743975931c3b654d9faa239faea29c43ff223b9cb27029f7a7544",
+        "path": "data/train-055.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "4d7747ca09059157f18e91d676a99731474298a5",
+        "size": 518847095,
+        "lfs": {
+          "oid": "4ce97aa143903066c1de3e0c6031970b24f182f83a10288b6f2d6e51bc83422d",
+          "size": 518847095,
+          "pointerSize": 134
+        },
+        "xetHash": "2716ea5949efdf46f2dbaeea0607ac4100d3e9f0f896a8e5271e2c8dc9825bd5",
+        "path": "data/train-027.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "7788b724ea95fda4805c68b1a92be5f4449cc59e",
+        "size": 507351379,
+        "lfs": {
+          "oid": "c34b1dcb379bf1cd1140cd5f0a58eaaa97970a99d389daca63a2e2895855aba3",
+          "size": 507351379,
+          "pointerSize": 134
+        },
+        "xetHash": "6d44d3eee2f66b75d6beb6185d67d1e1f7253f7c8ee8ddb86cdb6b896d416690",
+        "path": "data/train-026.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "bb4f9710108605242220bad588cde3a8c7eb56ec",
+        "size": 542055394,
+        "lfs": {
+          "oid": "86b046714343896da9d33a47b650ddc3fa7dda16c46b613919c9e121e68131c4",
+          "size": 542055394,
+          "pointerSize": 134
+        },
+        "xetHash": "d6afea686ac081acdb1b0ec4b710f656f45247e33fee23fbc07f32c36f470bdd",
+        "path": "data/train-021.parquet"
+      },
+      {
+        "type": "file",
+        "oid": "ec132e754171171d609d700e7c68f9b10591bd7d",
+        "size": 470883056,
+        "lfs": {
+          "oid": "6ea74e3fe2fb8e60aeb1e839b768c63f847a53a4b522eaeb039f646fef7e6d99",
+          "size": 470883056,
+          "pointerSize": 134
+        },
+        "xetHash": "c5828ca80f177d93c798ea39da20290e95ab08da670a375d2b3bfb7c21d86e85",
+        "path": "data/train-007.parquet"
+      }
+    ],
+    "rows_per_extra_shard": 6000,
+    "original_shards_use_all_rows": true,
+    "selection": "Four extra TRAIN shards selected by fixed seeded shuffle before reading labels; up to 6,000 uniformly sampled rows per extra shard. All original-shard rows retained as candidates. No official test access.",
+    "official_test_accessed": false
+  },
+  "old_split": {
+    "train_rows": 3832,
+    "validation_rows": 1167,
+    "group_overlap": {
+      "domain_group": 0,
+      "url_group": 0,
+      "html_group": 0,
+      "html_prefix_group": 0
+    },
+    "train_membership_sha256": "85d13ab57b106658a84dbdd1236577996a81229f8885968747e67793d7798b9b",
+    "validation_membership_sha256": "56477494af2aa81840d0aaf12aa88d75fc96de60f1fdfacda086e3406873b702"
+  },
+  "pool_rows": 31140,
+  "quarantined_rows": 2846,
+  "quarantined_old_train_rows": 111,
+  "conflicting_rows": 0,
+  "core": {
+    "rows": 3721,
+    "benign": 2173,
+    "phishing": 1548,
+    "ranked_phishing": 453,
+    "shared_phishing": 106,
+    "shared_benign": 0,
+    "query_benign": 0,
+    "historical_rank_unavailable_rows": 0,
+    "private_tenant_phishing": 404,
+    "compact_benign": 11
+  },
+  "expanded": {
+    "rows": 27127,
+    "benign": 15967,
+    "phishing": 11160,
+    "ranked_phishing": 2749,
+    "shared_phishing": 768,
+    "shared_benign": 8,
+    "query_benign": 0,
+    "historical_rank_unavailable_rows": 0,
+    "private_tenant_phishing": 3283,
+    "compact_benign": 85
+  },
+  "development": {
+    "rows": 1167,
+    "benign": 623,
+    "phishing": 544,
+    "ranked_phishing": 175,
+    "shared_phishing": 0,
+    "shared_benign": 0,
+    "query_benign": 0,
+    "historical_rank_unavailable_rows": 0,
+    "private_tenant_phishing": 175,
+    "compact_benign": 2
+  },
+  "identity_overlap": {
+    "domain_group": 0,
+    "url_group": 0,
+    "html_group": 0,
+    "html_prefix_group": 0,
+    "ctx_site_group": 0,
+    "ctx_normalized_text_group": 0
+  },
+  "group_identity_columns": [
+    "domain_group",
+    "url_group",
+    "html_group",
+    "html_prefix_group",
+    "ctx_site_group",
+    "ctx_normalized_text_group"
+  ],
+  "policy": "No additional row or old-core row connected to dev by URL/domain/full HTML/prefix HTML/canonical site/normalized text enters any new fit. Dev membership and order preserved.",
+  "official_test_accessed": false
+}

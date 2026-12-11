@@ -1,0 +1,84 @@
+{
+  "unique_fits": [
+    {
+      "key": "fit_11fa4ad0397e3c88",
+      "training_rows": 28282,
+      "membership_sha256": "11fa4ad0397e3c88d61a99d7eea0d4754ef25660d40d84cf940ec4a10e1838b2",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_124af3b829995e0c",
+      "training_rows": 29249,
+      "membership_sha256": "124af3b829995e0cedbd778a52ac11679dc99b4bb1ec7922ebecd62626f64f09",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_3b68d2b91e10d687",
+      "training_rows": 29248,
+      "membership_sha256": "3b68d2b91e10d687e3cf3c4e8b83b28cc10bea660512b00aaf25279c86c10aa2",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_598c4f65e94a5f59",
+      "training_rows": 27316,
+      "membership_sha256": "598c4f65e94a5f5966c8a458cf76b60d890d13acfdf324c1fca4359b400aecc4",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_59f246dab7bead0e",
+      "training_rows": 28283,
+      "membership_sha256": "59f246dab7bead0e219051ca214e2ecf0e6edd4c041388e58d82f0cefeb9ce4f",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_6256ecd0769bac7b",
+      "training_rows": 26348,
+      "membership_sha256": "6256ecd0769bac7b8eefccd8d3288a85d8f2b78d880d6077c9ca0e27ab1c3f44",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_658c317ccc4e6e80",
+      "training_rows": 27316,
+      "membership_sha256": "658c317ccc4e6e80399d8a71255fb32ccb2ece582b4529fe9601808d62d42c63",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_aea4aed15176ce22",
+      "training_rows": 29249,
+      "membership_sha256": "aea4aed15176ce22220cb86d87e1bb11bccb3414680c01cfabd427f1feb46bd6",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_cd48fab0c638001b",
+      "training_rows": 28281,
+      "membership_sha256": "cd48fab0c638001b5e8e805867bb2912a7ed1a0b3d2b754aed3ec6a12232e9e1",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_d4ad628b488d0086",
+      "training_rows": 30213,
+      "membership_sha256": "d4ad628b488d00868070bed2b4b5311a805cc9897efb44f733f5d8e57b5003e0",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_d5f853d178aa36ba",
+      "training_rows": 27316,
+      "membership_sha256": "d5f853d178aa36ba86f4f2ce4c4927935f4099508f6090d6a7dcc70aa8355eac",
+      "payload_verified": true
+    },
+    {
+      "key": "fit_e8fa30b5196e57d5",
+      "training_rows": 24358,
+      "membership_sha256": "e8fa30b5196e57d5aae4d652a3fbc4840f8ce390238fe1f7e3a7f4c82c18214f",
+      "payload_verified": true
+    }
+  ],
+  "prior_releases_unchanged": true,
+  "raw_parity_pages": 24,
+  "numeric_reload_max_error": 0.0,
+  "zero_fit_validation_test_identity_overlap": true,
+  "features": 59,
+  "threshold": 0.5,
+  "protocol_sha256": "5b77e639cb1096696d5d32b3723ce71903f8676805d0266f6c9a4ee0f6fa4127",
+  "final_bundle_manifest_sha256": "db693bfe485ecfbc4fcafe640b7985b1891613b6b48c94845608e9360616e877"
+}

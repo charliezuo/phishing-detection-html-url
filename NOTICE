@@ -1,0 +1,15 @@
+Project-authored source code is licensed under the MIT License in LICENSE.
+That license does not apply to model weights, datasets, or third-party captured content.
+
+Selected model training sources:
+- PhreshPhish, Dalton et al.; dataset source card CC BY 4.0.
+  https://huggingface.co/datasets/phreshphish/phreshphish
+  https://arxiv.org/abs/2507.10854
+- Phish360, Almakhamreh and Bozkir; author academic-research/attribution terms.
+  https://web.cs.hacettepe.edu.tr/~selman/phish360-dataset/
+  CrossPhire: Benefiting Multimodality for Robust Phishing Web Page Identification.
+  https://doi.org/10.3390/app16020751
+
+No separate commercial-use license for the model weights is granted or asserted here.
+Raw source captures are not redistributed. Other research sources are attributed in
+their notebook/report sections. Dependency licenses remain with their respective authors.

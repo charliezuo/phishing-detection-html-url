@@ -1,0 +1,60 @@
+{
+  "release": "lightgbm-v4",
+  "family": "LightGBM",
+  "threshold": 0.5,
+  "feature_count": 59,
+  "training_rows": 30213,
+  "bundle_files": {
+    "experiment_plan.json": {
+      "bytes": 1886,
+      "sha256": "5b77e639cb1096696d5d32b3723ce71903f8676805d0266f6c9a4ee0f6fa4127"
+    },
+    "frozen_policies.json": {
+      "bytes": 160,
+      "sha256": "fbc828a25fca253d46a001ce269bb8e2fb13816e80289741667f7ddd07ee7a85"
+    },
+    "imputer.joblib": {
+      "bytes": 975,
+      "sha256": "d56eedd406df1779863396ef12e5b5ac029ac9c05ebd25fce880e35479118a85"
+    },
+    "manifest.json": {
+      "bytes": 3462,
+      "sha256": "db693bfe485ecfbc4fcafe640b7985b1891613b6b48c94845608e9360616e877"
+    },
+    "model.txt": {
+      "bytes": 358971,
+      "sha256": "2dc3753cf6bd7092e1c4e15931f9f56ffac5733512b28a73db7da389f5c0467f"
+    },
+    "runtime/context_features.py": {
+      "bytes": 15496,
+      "sha256": "9d330288783ba5aac9ea48ff403db017d985e8f534fcf7d0505888da73075ef7"
+    },
+    "runtime/context_runtime.py": {
+      "bytes": 10820,
+      "sha256": "1d111451bc9ca8f603957972a50d2b614d773e2c13f900069fee6d7f9c0937ad"
+    },
+    "runtime/domain_reputation.py": {
+      "bytes": 8131,
+      "sha256": "d7c8cd5ad12f1c1e4692562baeb964d4b77390db852b25b2597c4cc2dc9614d0"
+    },
+    "runtime/features.py": {
+      "bytes": 8584,
+      "sha256": "024d0df2c2fcef9afaed62ffc075068eae56afcb2868c27b16203b76e99e6e3a"
+    },
+    "runtime_requirements.txt": {
+      "bytes": 120,
+      "sha256": "3f1811f0e6aa7f0d2e4c6eb16b546f1e0ecd782fa0cbef5a3ff84ca2047b6740"
+    }
+  },
+  "public_export": {
+    "datasets_included": false,
+    "row_level_outputs_included": false,
+    "executed_notebooks_included": false,
+    "v5_weights_included": false,
+    "tests_passed": 123
+  },
+  "evaluation": {
+    "report": "artifacts/reports/full_official_v6.json",
+    "status": "Previously inspected historical regression benchmark; not independent production qualification"
+  }
+}

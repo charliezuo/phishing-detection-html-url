@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "source": "Tranco popularity ranking, not a security reputation verdict",
+  "date": "2024-07-01",
+  "list_id": "58JNN",
+  "permalink": "https://tranco-list.eu/list/58JNN",
+  "metadata_url": "https://tranco-list.eu/api/lists/date/20240701",
+  "download_url": "https://tranco-list.eu/download/58JNN/1000000",
+  "snapshot_generated_at": "2024-07-01T22:00:01.550239+00:00",
+  "retrieved_at_utc": "2026-12-10T02:56:19.073462+00:00",
+  "configuration": {
+    "filterPLD": "on",
+    "endDate": "2024-07-01",
+    "startDate": "2024-06-02",
+    "listPrefix": "1000000",
+    "providers": [
+      "crux",
+      "farsight",
+      "majestic",
+      "radar",
+      "umbrella"
+    ],
+    "isDailyList": true,
+    "filterTLD": "false",
+    "combinationMethod": "dowdall"
+  },
+  "input_rows": 1000000,
+  "usable_domain_rows": 999990,
+  "invalid_domains_skipped": 10,
+  "download_sha256": "0a0c5e5ea3111245883e1e0c2154d5df2e937c6bd0222f5aed203e1bcc4d96c7",
+  "csv_sha256": "0a0c5e5ea3111245883e1e0c2154d5df2e937c6bd0222f5aed203e1bcc4d96c7",
+  "sqlite_sha256": "06d7e9aa0d28c6e700372b5c6428d20da1c1835861dac9c2bf11ee2daf44de80",
+  "sqlite_bytes": 22687744,
+  "attribution": "Le Pochat et al., Tranco, NDSS 2019; cite this permanent list ID.",
+  "terms_reference": "https://tranco-list.eu/",
+  "licensing_note": "Provider terms include attribution/share-alike/non-commercial components; no blanket commercial-use or redistribution permission is asserted. Raw ranking/index stay local.",
+  "domain_normalization": "idna-uts46-nontransitional-std3-v1",
+  "idna_version": "3.21",
+  "domain_normalizer_source_sha256": "d7c8cd5ad12f1c1e4692562baeb964d4b77390db852b25b2597c4cc2dc9614d0",
+  "index_built_at_utc": "2026-12-10T03:08:09.835096+00:00",
+  "derived_from": {
+    "directory": "tranco_20240701",
+    "manifest_sha256": "fc82c6ae4be8452a8b8a032652479b368522a5c434e89263875ffeefba4166e5",
+    "sqlite_sha256": "abae6e0c5e92365e399e85a4c2bc577d12fc5c3995603e59bff3a790954ba5c8",
+    "domain_normalization": "unrecorded"
+  }
+}

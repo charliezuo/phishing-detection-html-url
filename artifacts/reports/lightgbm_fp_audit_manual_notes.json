@@ -1,0 +1,11 @@
+{
+  "summaries_spot_checked": 32,
+  "selection": "19 highest-score FP cases plus deterministic representatives of overlapping diagnostic hints",
+  "full_html_or_live_websites_manually_verified": false,
+  "dataset_labels_reassigned": false,
+  "observations": [
+    "Captured account/login portals, hosted app shells, expired-sale pages, service redirects and access challenges were present.",
+    "Some captures with account/activation wording on unrelated hosted domains deserve label review; this is not proof of mislabeling.",
+    "Heuristic hints were sometimes triggered by generic footer/article text and are not definitive page categories."
+  ]
+}

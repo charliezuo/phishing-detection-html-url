@@ -1,0 +1,16 @@
+{
+  "all_2965_false_positive_rows_accounted_for": true,
+  "total_raw_rows_reviewed": 9465,
+  "every_raw_url_html_identity_hash_verified": true,
+  "tree_shap_score_reconstruction_verified": true,
+  "all_candidate_probe_rates_recomputed": true,
+  "private_viewer_record_and_text_roundtrip_verified": true,
+  "saved_model_release_and_archive_unchanged": true,
+  "models_refitted": false,
+  "thresholds_retuned": false,
+  "measured_feature_engineering_gain": false,
+  "feature_probe_and_heldout_unit_tests_passed": 21,
+  "manual_summary_spotchecks": 32,
+  "public_exports_exclude_private_case_rows": true,
+  "private_viewer_pagination_search_and_score_filter_verified": true
+}

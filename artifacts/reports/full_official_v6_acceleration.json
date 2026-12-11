@@ -1,0 +1,12 @@
+{
+  "policy": "Bounded memoization only of pure immutable-string registered-domain/site functions from the frozen extractor; no parsing, feature, model or threshold semantics changed.",
+  "cache_maxsize_per_function": 32768,
+  "verification_before_scoring": {
+    "original_raw_pages": 80,
+    "all_features_and_metadata_exactly_equal": true,
+    "uncached_seconds": 6.372993499971926,
+    "cached_seconds": 5.195636599790305,
+    "timing_is_shared_machine_development_probe_not_serving_benchmark": true
+  },
+  "application": "Later worker processes use memoized lookups; earlier compatible checkpoints are retained. Full-run extraction timing is not presented as a uniform benchmark. Saved bundles on disk remain unchanged."
+}

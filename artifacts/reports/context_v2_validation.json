@@ -1,0 +1,12 @@
+{
+  "tests_passed": 87,
+  "notebook_code_cells": 8,
+  "notebook_errors": 0,
+  "raw_page_and_numeric_parity_all_models": true,
+  "saved_v1_unchanged": true,
+  "official_test_accessed": false,
+  "frozen_plan_and_policies_unchanged_during_report_recovery": true,
+  "policy_threshold_mismatch_rejected": true,
+  "post_fit_source_fix": "Cast raw-page max delta from numpy float32 to Python float for JSON only; saved frozen_experiment_source.py matches original plan hash; no fits/scores/thresholds changed.",
+  "current_experiment_source_sha256": "103bc3cc6f6539f2c9b4630634dd33f45623f6657645eb8f626084468208fb67"
+}

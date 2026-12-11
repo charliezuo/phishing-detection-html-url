@@ -1,0 +1,18 @@
+{
+  "full_official_test_rows": 168060,
+  "source_shards": 21,
+  "all_rows_retained": true,
+  "frozen_plan_sha256": "50dfef90234c37611f4ea273be08e798c53f6f59e4733ac9a55f70a06cb69349",
+  "frozen_models_and_imputers_unchanged": true,
+  "no_refitting_or_test_threshold_tuning": true,
+  "prediction_inputs_exclude_labels": true,
+  "all_feature_cache_hashes_verified": true,
+  "all_prediction_hashes_verified": true,
+  "every_policy_and_confusion_metric_recomputed": true,
+  "transitive_identity_audit_recomputed": true,
+  "recall_guards_compare_same_test_rows": true,
+  "primary_policies": 7,
+  "total_frozen_policies": 11,
+  "feature_grouping_policy_and_heldout_unit_tests_passed": 12,
+  "official_test_split_accessed": true
+}

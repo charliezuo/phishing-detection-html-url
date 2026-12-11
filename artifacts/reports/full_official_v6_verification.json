@@ -1,0 +1,34 @@
+{
+  "expected_rows": 168060,
+  "benign_rows": 91260,
+  "phishing_rows": 76800,
+  "all_primary_rows_preserved": true,
+  "original_source_labels_and_fingerprints_aligned": true,
+  "independent_confusion_metric_recomputation_passed": true,
+  "models": [
+    {
+      "model": "targeted_v5",
+      "rows_scored": 168060,
+      "reload_checked_rows": 128,
+      "max_score_error": 0.0,
+      "manifest_unchanged": true
+    },
+    {
+      "model": "expanded_v4",
+      "rows_scored": 168060,
+      "reload_checked_rows": 128,
+      "max_score_error": 0.0,
+      "manifest_unchanged": true
+    }
+  ],
+  "raw_page_parity_checks": 21,
+  "model_policy_unchanged": true,
+  "threshold": 0.5,
+  "classifiers_refitted": false,
+  "thresholds_retuned": false,
+  "automated_tests_passed": 120,
+  "plan_sha256": "08aa85f16f3c84c448ff7c81a029641b65c46a61fba8b257b3408921779a4fc1",
+  "report_sha256": "ef46e957dc2f7fdf3767c6f4361515b7c480a556af57c203ee569e2b0874428f",
+  "private_predictions_sha256": "bcedae790897b271fac88c2b6960577f0e80f9f8d2ecc1c910917e6cf918feec",
+  "prior_release_archive_unchanged": true
+}

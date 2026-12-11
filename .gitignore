@@ -1,0 +1,25 @@
+# Private research sources and row-level outputs never belong in this repository.
+/data/
+/work/
+/artifacts/models/
+/artifacts/private/
+/artifacts/delivery/
+.venv/
+venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.parquet
+*.arrow
+*.npy
+*.npz
+*.zip
+*.pkl
+*.joblib
+!model/imputer.joblib
+.env
+.env.*
+*.pem
+*.key
+*.log

@@ -1,0 +1,23 @@
+{
+  "legacy_baselines_reproduced": {
+    "Prior only": true,
+    "URL only": true,
+    "URL + HTML": true
+  },
+  "numeric_tolerance": 1e-12,
+  "models_compared": 7,
+  "validation_rows_each": 1167,
+  "validation_positives_each": 544,
+  "validation_negatives_each": 623,
+  "ensemble_feature_count": 35,
+  "group_overlap": {
+    "domain_group": 0,
+    "url_group": 0,
+    "html_group": 0,
+    "html_prefix_group": 0
+  },
+  "train_membership_sha256": "85d13ab57b106658a84dbdd1236577996a81229f8885968747e67793d7798b9b",
+  "validation_membership_sha256": "56477494af2aa81840d0aaf12aa88d75fc96de60f1fdfacda086e3406873b702",
+  "official_test_split_accessed": false,
+  "no_validation_hyperparameter_or_threshold_search": true
+}

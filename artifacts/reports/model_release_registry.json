@@ -1,0 +1,13 @@
+{
+  "release_id": "phishing_tabular_v1_2026-12-08",
+  "directory": "artifacts/models/releases/phishing_tabular_v1_2026-12-08",
+  "archive": "artifacts/models/releases/phishing_tabular_v1_2026-12-08.zip",
+  "archive_bytes": 2916143,
+  "archive_sha256": "266a8d7155684f411de7196b09df1423ab356cf23489975f90354d235bbba1ac",
+  "manifest_sha256": "c05f5dffaa85bc6900498267cb80ce4d9b701c840d1417913e313168eb7e9431",
+  "model_versions": 7,
+  "frozen_threshold_policies": 11,
+  "preferred_candidate": "lightgbm/selected",
+  "all_restore_checks_passed": true,
+  "private_local_snapshot": true
+}

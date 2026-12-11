@@ -1,0 +1,15 @@
+population,kind,provider,rows,groups
+new_train,Hosted demo,Vercel,55,54
+new_train,SSO archive IdP,APPLE,54,1
+new_train,SSO archive IdP,FACEBOOK,84,1
+new_train,SSO archive IdP,GOOGLE,108,1
+new_train,SSO archive IdP,MICROSOFT,1,1
+new_train,SSO archive IdP,SINA_WEIBO,4,1
+new_train,SSO archive IdP,TWITTER_1.0,15,1
+validation,Hosted demo,Vercel,18,18
+validation,SSO archive IdP,GITHUB,2,1
+validation,SSO archive IdP,LINKEDIN,5,1
+test,Hosted demo,Vercel,18,18
+test,SSO archive IdP,MICROSOFT,7,1
+test,SSO archive IdP,QQ,12,1
+test,SSO archive IdP,WECHAT,4,1

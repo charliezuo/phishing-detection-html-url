@@ -1,0 +1,200 @@
+{
+  "verified_fits": [
+    {
+      "model": "matched_old_only",
+      "training_rows": 30205,
+      "membership_sha256": "6583a6b87243efe438568bc25c18b556a1630295627e88933303f70c37b3e103",
+      "payload_verified": true
+    },
+    {
+      "model": "augmented_x1",
+      "training_rows": 30526,
+      "membership_sha256": "67ba8826ffab7f3aefd7b4e8a54b5972f6f57bc25047ece12da54b7d02a5e2ae",
+      "payload_verified": true
+    },
+    {
+      "model": "augmented_x3",
+      "training_rows": 30526,
+      "membership_sha256": "67ba8826ffab7f3aefd7b4e8a54b5972f6f57bc25047ece12da54b7d02a5e2ae",
+      "payload_verified": true
+    }
+  ],
+  "zero_fit_assessment_identity_overlap": true,
+  "threshold": 0.5,
+  "feature_count": 59,
+  "selected_name": "augmented_x3",
+  "new_target_train_rows": 321,
+  "final_training_rows": 30526,
+  "captured_source_rows": 565,
+  "screened_rows": 389,
+  "source_duplicates_before_split": 2,
+  "new_test_rows": 41,
+  "new_test_groups": 20,
+  "raw_parity_pages": 20,
+  "reload_max_score_error": 0.0,
+  "prior_releases_unchanged": true,
+  "coverage": [
+    {
+      "population": "new_train",
+      "kind": "Hosted demo",
+      "provider": "Vercel",
+      "rows": 55,
+      "groups": 54
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "APPLE",
+      "rows": 54,
+      "groups": 1
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "FACEBOOK",
+      "rows": 84,
+      "groups": 1
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "GOOGLE",
+      "rows": 108,
+      "groups": 1
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "MICROSOFT",
+      "rows": 1,
+      "groups": 1
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "SINA_WEIBO",
+      "rows": 4,
+      "groups": 1
+    },
+    {
+      "population": "new_train",
+      "kind": "SSO archive IdP",
+      "provider": "TWITTER_1.0",
+      "rows": 15,
+      "groups": 1
+    },
+    {
+      "population": "validation",
+      "kind": "Hosted demo",
+      "provider": "Vercel",
+      "rows": 18,
+      "groups": 18
+    },
+    {
+      "population": "validation",
+      "kind": "SSO archive IdP",
+      "provider": "GITHUB",
+      "rows": 2,
+      "groups": 1
+    },
+    {
+      "population": "validation",
+      "kind": "SSO archive IdP",
+      "provider": "LINKEDIN",
+      "rows": 5,
+      "groups": 1
+    },
+    {
+      "population": "test",
+      "kind": "Hosted demo",
+      "provider": "Vercel",
+      "rows": 18,
+      "groups": 18
+    },
+    {
+      "population": "test",
+      "kind": "SSO archive IdP",
+      "provider": "MICROSOFT",
+      "rows": 7,
+      "groups": 1
+    },
+    {
+      "population": "test",
+      "kind": "SSO archive IdP",
+      "provider": "QQ",
+      "rows": 12,
+      "groups": 1
+    },
+    {
+      "population": "test",
+      "kind": "SSO archive IdP",
+      "provider": "WECHAT",
+      "rows": 4,
+      "groups": 1
+    }
+  ],
+  "quality": [
+    {
+      "population": "new_train",
+      "kind": "platform_curated_hosted_demo",
+      "rows": 55,
+      "missing": 0,
+      "truncated": 4,
+      "parse_failed": 0,
+      "body_seen": 55
+    },
+    {
+      "population": "new_train",
+      "kind": "sso_provider_html",
+      "rows": 266,
+      "missing": 0,
+      "truncated": 96,
+      "parse_failed": 0,
+      "body_seen": 170
+    },
+    {
+      "population": "validation",
+      "kind": "platform_curated_hosted_demo",
+      "rows": 18,
+      "missing": 0,
+      "truncated": 0,
+      "parse_failed": 0,
+      "body_seen": 18
+    },
+    {
+      "population": "validation",
+      "kind": "sso_provider_html",
+      "rows": 7,
+      "missing": 0,
+      "truncated": 0,
+      "parse_failed": 0,
+      "body_seen": 7
+    },
+    {
+      "population": "test",
+      "kind": "platform_curated_hosted_demo",
+      "rows": 18,
+      "missing": 0,
+      "truncated": 0,
+      "parse_failed": 0,
+      "body_seen": 18
+    },
+    {
+      "population": "test",
+      "kind": "sso_provider_html",
+      "rows": 23,
+      "missing": 0,
+      "truncated": 0,
+      "parse_failed": 0,
+      "body_seen": 23
+    }
+  ],
+  "interval_caveat": "Row-level Wilson intervals assume independent captures and are descriptive only. SSO test has23 captures in just2 provider-domain groups; zero errors is not evidence of zero population risk. Group bootstrap can degenerate with all-zero errors and few groups.",
+  "source_caveat": "Provenance-based weak benign labels; official IdP endpoints and platform catalog inclusion are not blanket security guarantees.",
+  "implementation_sha256": {
+    "src/targeted_data.py": "d470735ca8b71099c4e66089ead846c492f47cc91e51979e6c1ec07c85542732",
+    "src/targeted_experiment.py": "097bc702e43f51adfc34476adf4e6fd95d3d5133a7b5f39724db97c1f2364fe1",
+    "src/targeted_acquire.py": "94f2de76630f228c20a16ea069835bbb1463a7c47726e315dcd16cc580cb2c49"
+  },
+  "protocol_erratum": "The frozen protocol split_policy text says30313 prior rows; actual input was30213, as recorded in the partition audit and memberships. This transcription error did not affect splitting or fitting; the original frozen file remains unchanged."
+}

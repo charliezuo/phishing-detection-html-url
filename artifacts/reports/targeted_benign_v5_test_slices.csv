@@ -1,0 +1,16 @@
+model,slice,rows,false_positives,false_positive_rate,wilson95,groups
+frozen_v4,all,41,41,1.0,"[0.9143295511310926, 1.0]",20
+frozen_v4,sso_provider_html,23,23,1.0,"[0.8568788745827374, 1.0]",2
+frozen_v4,hosted_demos,18,18,1.0,"[0.8241154494176252, 1.0]",18
+frozen_v4,query_present,23,23,1.0,"[0.8568788745827374, 1.0]",2
+frozen_v4,strict_sso_query,17,17,1.0,"[0.8156763396284354, 1.0]",2
+matched_old_only,all,41,41,1.0,"[0.9143295511310926, 1.0]",20
+matched_old_only,sso_provider_html,23,23,1.0,"[0.8568788745827374, 1.0]",2
+matched_old_only,hosted_demos,18,18,1.0,"[0.8241154494176252, 1.0]",18
+matched_old_only,query_present,23,23,1.0,"[0.8568788745827374, 1.0]",2
+matched_old_only,strict_sso_query,17,17,1.0,"[0.8156763396284354, 1.0]",2
+selected,all,41,7,0.17073170731707318,"[0.08525143995273898, 0.31262909954629764]",20
+selected,sso_provider_html,23,0,0.0,"[0.0, 0.14312112541726274]",2
+selected,hosted_demos,18,7,0.3888888888888889,"[0.20304991926931162, 0.6138133141934384]",18
+selected,query_present,23,0,0.0,"[0.0, 0.14312112541726274]",2
+selected,strict_sso_query,17,0,0.0,"[0.0, 0.18432366037156456]",2

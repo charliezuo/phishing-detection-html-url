@@ -1,0 +1,13 @@
+scope,padding_chars,representation,html_chars,original_visible_chars,normalized_text_chars,score
+"Synthetic representation check, not test-set performance",16,whitespace,146,74,57,0.9648373289766468
+"Synthetic representation check, not test-set performance",16,comment,146,57,57,0.9661144599799584
+"Synthetic representation check, not test-set performance",64,whitespace,194,122,57,0.9761109962674808
+"Synthetic representation check, not test-set performance",64,comment,194,57,57,0.9661144599799584
+"Synthetic representation check, not test-set performance",256,whitespace,386,314,57,0.9788789122663475
+"Synthetic representation check, not test-set performance",256,comment,386,57,57,0.9661144599799584
+"Synthetic representation check, not test-set performance",1024,whitespace,1154,1082,57,0.9784109760861778
+"Synthetic representation check, not test-set performance",1024,comment,1154,57,57,0.9661144599799584
+"Synthetic representation check, not test-set performance",4096,whitespace,4226,4154,57,0.9788092889380624
+"Synthetic representation check, not test-set performance",4096,comment,4226,57,57,0.9661144599799584
+"Synthetic representation check, not test-set performance",16384,whitespace,16514,16442,57,0.9066998015677993
+"Synthetic representation check, not test-set performance",16384,comment,16514,57,57,0.8860960587615173

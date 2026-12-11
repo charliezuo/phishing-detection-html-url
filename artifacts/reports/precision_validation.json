@@ -1,0 +1,17 @@
+{
+  "training_only_grouped_CV_fits": 54,
+  "selected_boosters": 3,
+  "user_recall_loss_budget_pp": 5,
+  "training_input_has_no_validation_data": true,
+  "fold_identity_overlap": 0,
+  "assessment_identity_overlap": 0,
+  "every_OOF_threshold_and_candidate_choice_recomputed": true,
+  "all_private_asset_hashes_verified": true,
+  "selected_bundle_reload_probability_parity_verified": true,
+  "reference_probabilities_exactly_reproduced": true,
+  "all_confusion_metrics_recomputed": true,
+  "full_budget_threshold_plans_verified": true,
+  "pipeline_feature_rows_reproduced": true,
+  "official_test_split_accessed": false,
+  "unit_tests_passed": 9
+}
