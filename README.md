@@ -4,6 +4,8 @@ CPU phishing detection with **LightGBM v4**, using 59 static URL, hostname, HTML
 
 The detector accepts a URL and **already captured HTML**. It does not visit the URL, execute JavaScript, submit forms or perform live reputation checks.
 
+**Try the [Hugging Face Gradio app](https://huggingface.co/spaces/mldscz/phishing_detection_html_url).** Submit a page URL and pasted HTML or a UTF-8 HTML file. Use public or synthetic captures, remove credentials and personal data, and inspect the capture warnings. Scores are uncalibrated; a negative result does not establish safety. The Space is hosted on ZeroGPU; the LightGBM model uses CPU, while its required hosting wrapper allocates a GPU and is subject to ZeroGPU queueing/quota.
+
 ## Selected model and evaluation
 
 | Saved model | Precision | Recall | F1 | Benign false-positive rate | FP / misses |

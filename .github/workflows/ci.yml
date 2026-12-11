@@ -16,3 +16,4 @@ jobs:
       - run: python predict.py --url https://example.org/documentation --html-file examples/documentation.html
       - run: python -m pip install -r requirements-app.txt
       - run: python scripts/smoke_gradio.py
+      - run: python scripts/publish_space.py

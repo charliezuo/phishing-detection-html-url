@@ -11,6 +11,7 @@ import gradio as gr
 from app_backend import InputError, evaluate, get_detector
 
 PROJECT_URL = 'https://github.com/charliezuo/phishing-detection-html-url'
+ZERO_GPU_HOST = os.getenv('SPACES_ZERO_GPU') == '1'
 
 
 def analyze(url, html, file_bytes, source):
@@ -24,11 +25,20 @@ def analyze(url, html, file_bytes, source):
         raise gr.Error('Inference could not complete. Please retry later.') from None
 
 
+# ZeroGPU requires a registered decorated event handler. The frozen LightGBM
+# implementation remains CPU-only; this wrapper supplies the hosting contract.
+if ZERO_GPU_HOST:
+    import spaces
+    analyze = spaces.GPU(duration=10)(analyze)
+
+
 def create_demo():
     with gr.Blocks(title='Phishing detection · LightGBM V4', analytics_enabled=False,
                    delete_cache=(300, 300)) as demo:
         gr.Markdown('# Phishing detection with HTML and URL\n'
-                    'Test the frozen **LightGBM V4** model on a page URL and captured HTML. **Runs on CPU.**')
+                    'Test the frozen **LightGBM V4** model on a page URL and captured HTML. '
+                    + ('**CPU model · ZeroGPU hosting.** GPU allocation, queueing and quota apply.'
+                       if ZERO_GPU_HOST else '**Runs on CPU.**'))
         gr.Markdown('The app parses submitted text without opening the URL or rendering the page. '
                     'Use public or synthetic captures; remove passwords, tokens and personal data before submitting.')
         url = gr.Textbox(label='Page URL', placeholder='https://example.org/account', max_lines=2)

@@ -9,12 +9,14 @@ python_version: '3.12'
 app_file: app.py
 suggested_hardware: cpu-basic
 pinned: false
-short_description: Static URL and HTML phishing detection with LightGBM V4 on CPU
+short_description: URL and HTML phishing detection with LightGBM V4
 ---
 
 # Phishing Detection V4
 
-Gradio demo for the frozen 59-feature LightGBM V4 model. Submit a page URL together with pasted HTML or a UTF-8 HTML file. The app runs on CPU Basic; it does not fetch the URL or execute/render submitted HTML.
+Gradio demo for the frozen 59-feature LightGBM V4 model. Submit a page URL together with pasted HTML or a UTF-8 HTML file. The model runs on CPU; it does not fetch the URL or execute/render submitted HTML.
+
+This Space is hosted on ZeroGPU. Its required GPU-decorated handler allocates a GPU even though LightGBM uses CPU, so ZeroGPU queueing and user quota apply. The server inference timer excludes allocation, worker startup, queue wait and network time. Local runs use CPU directly without that wrapper.
 
 The score is uncalibrated, and a negative decision does not establish safety. Known weaknesses include benign login/hosted-page false positives and capture-mode shifts. The 168,060-page historical benchmark was inspected during model development: precision 95.18%, recall 85.57%, threshold 0.5.
 
