@@ -21,6 +21,8 @@ V5 reduced false positives on certain query and hosted-page slices but regressed
 
 ## Run inference locally
 
+For the interactive URL + HTML interface, install `requirements-app.txt` and run `python app.py`, then open `http://127.0.0.1:7860`. It supports pasted HTML or UTF-8 file upload, shows capture-quality warnings and server inference time, and uses the original V4 threshold. See the [Gradio and Hugging Face deployment guide](docs/DEPLOYMENT.md).
+
 Use Python 3.12 and a virtual environment. No GPU, account token or dataset download is required for inference.
 
 ```bash

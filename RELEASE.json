@@ -51,7 +51,7 @@
     "row_level_outputs_included": false,
     "executed_notebooks_included": false,
     "v5_weights_included": false,
-    "tests_passed": 123
+    "tests_passed": 128
   },
   "evaluation": {
     "report": "artifacts/reports/full_official_v6.json",
